@@ -3,1114 +3,1612 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ronald Fabian Moreno Guzman | Portafolio Profesional</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts -->
+    <title>Ronald Fabián Moreno Guzmán | Líder de Talento Humano, DO &amp; People Analytics</title>
+    <meta name="description" content="Psicólogo y Especialista en Talento Humano, Productividad e Innovación (+10 años). Combino estrategia humana (EX/CX, People Analytics) con creación de soluciones digitales con IA (Vibe Coding) a $0.">
+
+    <!-- Open Graph / Buscadores y Redes Profesionales -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:url" content="https://cv-ronald-moreno.vercel.app/">
+    <meta property="og:site_name" content="Curriculum Vitae · Ronald Fabián Moreno Guzmán">
+    <meta property="og:title" content="Ronald Fabián Moreno Guzmán | Talento Humano, DO &amp; People Analytics">
+    <meta property="og:description" content="Líder estratégico de Talento Humano (+10 años) con enfoque en People Analytics, Cultura EX/CX y creación de productos digitales reales con IA (Vibe Coding) a $0.">
+    <meta property="og:image" content="https://cv-ronald-moreno.vercel.app/og-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Curriculum Vitae Ejecutivo de Ronald Fabián Moreno Guzmán">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ronald Fabián Moreno Guzmán | Talento Humano, DO &amp; People Analytics">
+    <meta name="twitter:description" content="Estrategia Humana (+10 años) + Vibe Coding con IA: soluciones digitales reales en producción a $0.">
+    <meta name="twitter:image" content="https://cv-ronald-moreno.vercel.app/og-preview.png">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="canonical" href="https://cv-ronald-moreno.vercel.app/">
+
+    <!-- Tipografía Editorial: DM Serif Display + Plus Jakarta Sans + Caveat -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        background: '#030303',
-                        surface: '#0f0f11',
-                        border: '#27272a',
-                    },
-                    backgroundImage: {
-                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-                    }
-                }
-            }
-        }
-    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
         :root {
+            --paper: #F3EFE6;
+            --paper-elev: #EAE4D8;
+            --paper-border: rgba(30, 27, 24, 0.12);
+            --night: #172223;
+            --night-elev: #1E2C2E;
+            --night-border: rgba(243, 239, 230, 0.14);
+            --ink: #1E1B18;
+            --ink-muted: #5F5850;
+            --ink-on-night: #F3EFE6;
+            --ink-on-night-muted: #B8C2C3;
+            --pen: #C85A32;
+            --pen-light: #E8835C;
+
+            --font-display: 'DM Serif Display', Georgia, serif;
+            --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+            --font-hand: 'Caveat', 'Segoe Print', cursive;
+
             --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+            --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
         }
 
-        body {
-            background-color: #030303;
-            color: #fafafa;
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            background-color: var(--paper);
+            color: var(--ink);
+            font-family: var(--font-body);
+            -webkit-font-smoothing: antialiased;
             overflow-x: hidden;
         }
 
-        /* Aurora Mesh Background */
-        .aurora-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
-            z-index: -2;
-            overflow: hidden;
-            background-color: #030303;
+        body {
+            margin: 0;
+            background-color: var(--paper);
+            color: var(--ink);
+            line-height: 1.65;
+            overflow-x: hidden;
         }
 
-        .aurora-blob {
-            position: absolute;
-            border-radius: 50%;
-            filter: blur(120px);
-            opacity: 0.5;
-            mix-blend-mode: screen;
+        ::selection {
+            background-color: rgba(200, 90, 50, 0.22);
+            color: var(--ink);
         }
 
-        .blob-1 {
-            background: #4f46e5; /* Indigo */
-            width: 45vw;
-            height: 45vh;
-            top: -10%;
-            left: -10%;
-            animation: float 20s infinite alternate ease-in-out;
+        .sheet-night ::selection {
+            background-color: rgba(232, 131, 92, 0.28);
+            color: var(--ink-on-night);
         }
 
-        .blob-2 {
-            background: #9333ea; /* Purple */
-            width: 55vw;
-            height: 55vh;
-            bottom: -20%;
-            right: -10%;
-            animation: float 25s infinite alternate-reverse ease-in-out;
+        /* Tipografía base */
+        .font-display {
+            font-family: var(--font-display);
+            letter-spacing: -0.02em;
         }
 
-        .blob-3 {
-            background: #ec4899; /* Pink */
-            width: 40vw;
-            height: 40vh;
-            top: 30%;
-            left: 30%;
-            animation: float 22s infinite alternate ease-in-out;
-            opacity: 0.3;
+        .font-hand {
+            font-family: var(--font-hand);
         }
 
-        @keyframes float {
-            0% { transform: translate(0, 0) scale(1); }
-            50% { transform: translate(5%, 10%) scale(1.1); }
-            100% { transform: translate(-5%, -5%) scale(0.9); }
+        .eyebrow {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: var(--pen);
         }
 
-        /* Canvas Background */
-        #particle-canvas {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
-            z-index: -1;
-            pointer-events: none;
-            opacity: 0.8;
+        .sheet-night .eyebrow {
+            color: var(--pen-light);
         }
 
-        /* Glassmorphism Cards */
-        .glass-card {
-            background: rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(24px);
-            -webkit-backdrop-filter: blur(24px);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            border-top: 1px solid rgba(255, 255, 255, 0.15);
-            border-left: 1px solid rgba(255, 255, 255, 0.1);
-            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
-            transition: transform 0.5s cubic-bezier(0.25, 1, 0.25, 1), background 0.5s ease, border-color 0.5s ease, box-shadow 0.5s ease;
-        }
-
-        .glass-card:hover {
-            background: rgba(255, 255, 255, 0.08);
-            border-color: rgba(147, 51, 234, 0.5); /* Purple border on hover */
-            box-shadow: 0 8px 32px 0 rgba(147, 51, 234, 0.15);
-            transform: translateY(-6px);
-        }
-
-        /* Scroll Reveal Animations */
-        .reveal {
-            opacity: 0;
-            transform: translateY(18px);
-            transition: opacity 0.36s var(--ease-out), transform 0.36s var(--ease-out);
-        }
-        
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Text Gradients */
-        .text-gradient {
-            background: linear-gradient(to right, #ffffff, #a1a1aa);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-        
-        .text-gradient-accent {
-            background: linear-gradient(to right, #60a5fa, #c084fc, #f472b6); /* Blue to Purple to Pink */
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        /* Timeline styles */
-        .timeline-dot {
-            width: 14px;
-            height: 14px;
-            background: #c084fc;
-            border-radius: 50%;
-            position: absolute;
-            left: -7px;
-            top: 6px;
-            box-shadow: 0 0 20px rgba(192, 132, 252, 0.8);
-            border: 2px solid #030303;
-        }
-
-        /* Colorful Glowing Button */
-        .btn-glow {
+        /* Hojas alternadas Papel / Noche */
+        .sheet {
             position: relative;
-            z-index: 1;
-            overflow: hidden;
+            width: 100%;
+            padding: 4.5rem 1rem;
         }
-        .btn-glow::before {
-            content: '';
+
+        @media (min-width: 768px) {
+            .sheet {
+                padding: 7rem 2.5rem;
+            }
+        }
+
+        .sheet-paper {
+            background-color: var(--paper);
+            color: var(--ink);
+        }
+
+        .sheet-night {
+            background-color: var(--night);
+            color: var(--ink-on-night);
+        }
+
+        @media (min-width: 768px) {
+            .sheet-night {
+                border-radius: 28px 28px 0 0;
+            }
+        }
+
+        .sheet-inner {
+            max-width: 1040px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .sheet-inner > *,
+        .grid-2 > *,
+        .grid-3 > *,
+        .hero-split > *,
+        .profile-split > *,
+        .edu-layout > * {
+            min-width: 0;
+        }
+
+        .hide-sm {
+            display: none;
+        }
+
+        @media (min-width: 600px) {
+            .hide-sm {
+                display: inline;
+            }
+        }
+
+        /* Barra superior fija minimalista */
+        .topbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 50;
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            background-color: rgba(243, 239, 230, 0.92);
+            border-bottom: 1px solid var(--paper-border);
+            color: var(--ink);
+            transition: background-color 220ms var(--ease-out), color 220ms var(--ease-out), border-color 220ms var(--ease-out);
+        }
+
+        .topbar.is-night {
+            background-color: rgba(23, 34, 35, 0.92);
+            border-bottom-color: var(--night-border);
+            color: var(--ink-on-night);
+        }
+
+        .topbar-btn {
+            color: var(--ink);
+        }
+
+        .topbar.is-night .topbar-btn {
+            color: var(--ink-on-night);
+        }
+
+        .topbar-inner {
+            max-width: 1120px;
+            margin: 0 auto;
+            height: 60px;
+            padding: 0 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            font-size: 0.82rem;
+        }
+
+        @media (min-width: 640px) {
+            .topbar-inner {
+                padding: 0 2rem;
+            }
+        }
+
+        .topbar-progress {
             position: absolute;
-            top: -2px; left: -2px; right: -2px; bottom: -2px;
-            background: linear-gradient(45deg, #3b82f6, #9333ea, #ec4899, #3b82f6);
-            z-index: -1;
-            background-size: 400%;
-            animation: border-glow 8s linear infinite;
-            border-radius: 9999px;
-            transition: opacity 0.3s ease-in-out;
-            opacity: 0;
-        }
-        .btn-glow:hover::before {
-            opacity: 1;
-        }
-        @keyframes border-glow {
-            0% { background-position: 0 0; }
-            50% { background-position: 400% 0; }
-            100% { background-position: 0 0; }
+            bottom: 0;
+            left: 0;
+            height: 2px;
+            width: 100%;
+            background-color: var(--pen);
+            transform-origin: left center;
+            transform: scaleX(0);
         }
 
-        /* Mobile Menu Transition */
-        #mobile-menu {
-            transition: opacity 0.25s var(--ease-out), transform 0.25s var(--ease-out);
-        }
-        .menu-open {
-            opacity: 1 !important;
-            transform: translateY(0) !important;
-            pointer-events: auto !important;
+        .topbar.is-night .topbar-progress {
+            background-color: var(--pen-light);
         }
 
-        /* Tactile Button Response */
+        /* Botón táctil (Emil / Apple craft) */
         .btn-press {
-            transition: transform 160ms var(--ease-out), opacity 160ms var(--ease-out), background-color 160ms var(--ease-out);
+            transition: transform 160ms var(--ease-out), background-color 180ms ease, border-color 180ms ease, color 180ms ease, opacity 180ms ease;
         }
-        .btn-press:active {
+
+        .btn-press:active:not(:disabled) {
             transform: scale(0.97);
         }
 
-        /* Project Details Accordion */
+        /* Índice desplegable (Contents) - asimetría entrada/salida + blur sutil */
+        .index-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 60;
+            background-color: rgba(23, 34, 35, 0.96);
+            color: var(--ink-on-night);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 2rem 1.5rem;
+            opacity: 0;
+            visibility: hidden;
+            transform: scale(0.96);
+            filter: blur(2px);
+            transition: opacity 160ms var(--ease-out), transform 160ms var(--ease-out), filter 160ms var(--ease-out), visibility 160ms;
+        }
+
+        .index-overlay.is-open {
+            opacity: 1;
+            visibility: visible;
+            transform: scale(1);
+            filter: blur(0);
+            transition: opacity 240ms var(--ease-out), transform 240ms var(--ease-out), filter 240ms var(--ease-out), visibility 240ms;
+        }
+
+        /* Tarjetas editoriales */
+        .card-paper {
+            background-color: rgba(255, 255, 255, 0.56);
+            border: 1px solid var(--paper-border);
+            border-radius: 20px;
+            transition: transform 220ms var(--ease-out), border-color 180ms ease, background-color 180ms ease;
+        }
+
+        .card-night {
+            background-color: var(--night-elev);
+            border: 1px solid var(--night-border);
+            border-radius: 20px;
+            transition: transform 220ms var(--ease-out), border-color 180ms ease;
+        }
+
+        /* Retrato editorial circular (a color en móvil; B&N -> color en hover solo en puntero fino) */
+        .portrait-ring {
+            max-width: 300px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 8px;
+            border-radius: 50%;
+            border: 1.5px dashed rgba(200, 90, 50, 0.45);
+        }
+
+        .portrait-frame {
+            position: relative;
+            aspect-ratio: 1 / 1;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 1.5px solid rgba(30, 27, 24, 0.25);
+            background-color: var(--night);
+            box-shadow: 0 18px 42px -18px rgba(23, 34, 35, 0.28);
+        }
+
+        .portrait-frame img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center center;
+            transform: scale(1.03);
+            filter: none;
+            transition: filter 260ms var(--ease-out), transform 260ms var(--ease-out);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .card-paper:hover {
+                border-color: rgba(200, 90, 50, 0.45);
+                background-color: rgba(255, 255, 255, 0.82);
+            }
+
+            .card-night:hover {
+                border-color: rgba(232, 131, 92, 0.45);
+            }
+
+            .portrait-frame img {
+                filter: grayscale(100%) contrast(1.06);
+            }
+
+            .portrait-frame:hover img,
+            .portrait-frame:focus-within img {
+                filter: grayscale(0%) contrast(1.02);
+                transform: scale(1.06);
+            }
+        }
+
+        /* Marcas de pluma SVG */
+        .pen-mark {
+            position: relative;
+            display: inline;
+        }
+
+        .pen-mark-keep {
+            position: relative;
+            display: inline-block;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 640px) {
+            .pen-mark {
+                display: inline-block;
+                white-space: nowrap;
+            }
+        }
+
+        @media (max-width: 639px) {
+            .pen-mark .pen-svg,
+            .pen-mark .pen-under-svg {
+                display: none;
+            }
+            .pen-mark {
+                text-decoration: underline;
+                text-decoration-color: var(--pen);
+                text-underline-offset: 4px;
+                text-decoration-thickness: 2px;
+            }
+            .sheet-night .pen-mark {
+                text-decoration-color: var(--pen-light);
+            }
+        }
+
+        .pen-svg {
+            position: absolute;
+            left: -6%;
+            top: -12%;
+            width: 112%;
+            height: 124%;
+            pointer-events: none;
+            overflow: visible;
+        }
+
+        .pen-under-svg {
+            position: absolute;
+            left: -2%;
+            bottom: -4px;
+            width: 104%;
+            height: 10px;
+            pointer-events: none;
+            overflow: visible;
+        }
+
+        .pen-stroke {
+            fill: none;
+            stroke: var(--pen);
+            stroke-width: 2.2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .sheet-night .pen-stroke {
+            stroke: var(--pen-light);
+        }
+
+        /* Acordeón de detalles técnicos */
         .project-details summary {
             list-style: none;
         }
+
         .project-details summary::-webkit-details-marker {
             display: none;
         }
-        .project-details .chevron-icon {
+
+        .project-details .chevron {
             transition: transform 200ms var(--ease-out);
         }
-        .project-details[open] .chevron-icon {
+
+        .project-details[open] .chevron {
             transform: rotate(180deg);
         }
 
+        /* Fichas interactivas de herramientas */
+        .tool-tile {
+            cursor: pointer;
+            background-color: rgba(255, 255, 255, 0.65);
+            border: 1px solid var(--paper-border);
+            border-radius: 14px;
+            padding: 0.9rem 1rem;
+            text-align: left;
+            transition: transform 160ms var(--ease-out), border-color 180ms ease, background-color 180ms ease;
+        }
+
+        .tool-tile:focus-visible,
+        .tool-tile.is-active {
+            border-color: var(--pen);
+            background-color: #FFFFFF;
+            transform: translateY(-2px);
+            outline: none;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .tool-tile:hover {
+                border-color: var(--pen);
+                background-color: #FFFFFF;
+                transform: translateY(-2px);
+            }
+        }
+
+        .tool-tile:active {
+            transform: scale(0.97);
+        }
+
+        #tool-note {
+            transition: opacity 160ms var(--ease-out), filter 160ms var(--ease-out);
+        }
+
+        #tool-note.is-swapping {
+            opacity: 0.45;
+            filter: blur(2px);
+        }
+
+        /* Utilidades de layout responsivas */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 820px) {
+            .grid-2 {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 1.75rem;
+            }
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1rem;
+        }
+
+        @media (min-width: 768px) {
+            .grid-3 {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 1.25rem;
+            }
+        }
+
+        .hero-split {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .hero-split {
+                grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+                gap: 3.5rem;
+            }
+        }
+
+        .profile-split {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        @media (min-width: 860px) {
+            .profile-split {
+                grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+                gap: 3.5rem;
+            }
+        }
+
+        .edu-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 2.5rem;
+            align-items: start;
+        }
+
+        @media (min-width: 900px) {
+            .edu-layout {
+                grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.75fr);
+                gap: 3rem;
+            }
+        }
+
+        /* Reduced Motion */
         @media (prefers-reduced-motion: reduce) {
-            .aurora-blob,
-            .animate-ping,
-            .animate-pulse {
-                animation: none !important;
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-property: opacity, color, background-color, border-color !important;
+                transition-duration: 180ms !important;
+                transition-timing-function: ease !important;
             }
-            .reveal {
-                opacity: 1 !important;
+            .btn-press:active:not(:disabled),
+            .tool-tile:hover,
+            .tool-tile:focus-visible,
+            .tool-tile.is-active,
+            .tool-tile:active {
                 transform: none !important;
-                transition: none !important;
             }
-            .btn-press,
-            .project-details .chevron-icon,
-            #mobile-menu,
-            .glass-card {
-                transition: none !important;
+            .portrait-frame img {
+                filter: none !important;
+                transform: scale(1.03) !important;
+            }
+        }
+
+        /* Impresión limpia para Guardar PDF */
+        @media print {
+            @page {
+                size: A4;
+                margin: 12mm;
+            }
+            .topbar,
+            .no-print,
+            .index-overlay {
+                display: none !important;
+            }
+            html, body, .sheet, .sheet-paper, .sheet-night {
+                background: #FFFFFF !important;
+                color: #1E1B18 !important;
+                padding: 0.8rem 0 !important;
+            }
+            .card-paper, .card-night, .tool-tile {
+                background: #FFFFFF !important;
+                color: #1E1B18 !important;
+                border: 1px solid #D5CEC2 !important;
+                break-inside: avoid;
+            }
+            .sheet-night .eyebrow,
+            .sheet-night .pen-accent {
+                color: #C85A32 !important;
+            }
+            .sheet-night .muted-text {
+                color: #4A443E !important;
+            }
+            .portrait-frame img {
+                filter: grayscale(0%) !important;
+            }
+            details.project-details {
+                display: block !important;
             }
         }
     </style>
 </head>
-<body class="antialiased selection:bg-purple-500/30 selection:text-white overflow-x-hidden">
+<body>
 
-    <!-- Aurora Background -->
-    <div class="aurora-container w-full h-full">
-        <div class="aurora-blob blob-1"></div>
-        <div class="aurora-blob blob-2"></div>
-        <div class="aurora-blob blob-3"></div>
+    <!-- Barra Superior Editorial -->
+    <header id="topbar" class="topbar" role="banner">
+        <div class="topbar-inner">
+            <div style="display:flex;align-items:center;gap:0.65rem;">
+                <span style="font-weight:700;letter-spacing:0.06em;">2026</span>
+                <span class="hide-sm" style="opacity:0.45;">·</span>
+                <span class="hide-sm" style="opacity:0.75;white-space:nowrap;">Bogotá · Remoto</span>
+            </div>
+
+            <button id="open-index-btn" type="button" class="btn-press pen-mark-keep topbar-btn" aria-expanded="false" aria-controls="index-overlay" style="background:none;border:none;font:inherit;font-weight:700;cursor:pointer;padding:0.25rem 0.65rem;">
+                Curriculum Vitae
+                <svg class="pen-svg" viewBox="0 0 180 44" preserveAspectRatio="none" aria-hidden="true">
+                    <path class="pen-stroke" d="M18,8 C55,2 145,2 170,16 C178,24 162,38 95,40 C28,41 6,30 10,18 C13,10 34,6 64,6" />
+                </svg>
+            </button>
+
+            <div style="display:flex;align-items:center;gap:0.45rem;min-width:0;">
+                <span id="topbar-name" class="hide-sm" style="font-weight:600;white-space:nowrap;">Ronald Moreno</span>
+                <span class="hide-sm" style="opacity:0.4;">/</span>
+                <span id="topbar-sec" style="font-family:var(--font-hand);font-size:1.1rem;color:var(--pen);white-space:nowrap;">portada</span>
+            </div>
+        </div>
+        <div id="topbar-progress" class="topbar-progress" aria-hidden="true"></div>
+    </header>
+
+    <!-- Índice Desplegable (Contents) -->
+    <div id="index-overlay" class="index-overlay" aria-hidden="true" role="dialog" aria-label="Índice del Curriculum Vitae">
+        <div style="max-width:760px;width:100%;margin:0 auto;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem;">
+                <span class="eyebrow" style="color:var(--pen-light);">Índice Ejecutivo</span>
+                <button id="close-index-btn" type="button" class="btn-press" style="background:rgba(243,239,230,0.1);border:1px solid rgba(243,239,230,0.22);color:var(--ink-on-night);border-radius:999px;padding:0.45rem 1rem;font-size:0.85rem;cursor:pointer;">
+                    Cerrar ×
+                </button>
+            </div>
+            <nav aria-label="Navegación por hojas">
+                <ol style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem 2rem;">
+                    <li><a href="#inicio" class="index-link" style="display:flex;align-items:baseline;gap:0.75rem;color:var(--ink-on-night);text-decoration:none;font-family:var(--font-display);font-size:1.75rem;padding:0.35rem 0;"><span style="font-family:var(--font-body);font-size:0.75rem;color:var(--pen-light);font-weight:700;">01</span>Portada</a></li>
+                    <li><a href="#perfil" class="index-link" style="display:flex;align-items:baseline;gap:0.75rem;color:var(--ink-on-night);text-decoration:none;font-family:var(--font-display);font-size:1.75rem;padding:0.35rem 0;"><span style="font-family:var(--font-body);font-size:0.75rem;color:var(--pen-light);font-weight:700;">02</span>Perfil &amp; Retrato</a></li>
+                    <li><a href="#experiencia" class="index-link" style="display:flex;align-items:baseline;gap:0.75rem;color:var(--ink-on-night);text-decoration:none;font-family:var(--font-display);font-size:1.75rem;padding:0.35rem 0;"><span style="font-family:var(--font-body);font-size:0.75rem;color:var(--pen-light);font-weight:700;">03</span>Trayectoria</a></li>
+                    <li><a href="#proyectos" class="index-link" style="display:flex;align-items:baseline;gap:0.75rem;color:var(--ink-on-night);text-decoration:none;font-family:var(--font-display);font-size:1.75rem;padding:0.35rem 0;"><span style="font-family:var(--font-body);font-size:0.75rem;color:var(--pen-light);font-weight:700;">04</span>Laboratorio IA</a></li>
+                    <li><a href="#educacion" class="index-link" style="display:flex;align-items:baseline;gap:0.75rem;color:var(--ink-on-night);text-decoration:none;font-family:var(--font-display);font-size:1.75rem;padding:0.35rem 0;"><span style="font-family:var(--font-body);font-size:0.75rem;color:var(--pen-light);font-weight:700;">05</span>Educación &amp; QR</a></li>
+                    <li><a href="#habilidades" class="index-link" style="display:flex;align-items:baseline;gap:0.75rem;color:var(--ink-on-night);text-decoration:none;font-family:var(--font-display);font-size:1.75rem;padding:0.35rem 0;"><span style="font-family:var(--font-body);font-size:0.75rem;color:var(--pen-light);font-weight:700;">06</span>Ecosistema</a></li>
+                    <li><a href="#contacto" class="index-link" style="display:flex;align-items:baseline;gap:0.75rem;color:var(--ink-on-night);text-decoration:none;font-family:var(--font-display);font-size:1.75rem;padding:0.35rem 0;"><span style="font-family:var(--font-body);font-size:0.75rem;color:var(--pen-light);font-weight:700;">07</span>Contacto</a></li>
+                </ol>
+            </nav>
+            <p style="margin-top:2.5rem;padding-top:1.25rem;border-top:1px solid var(--night-border);font-size:0.85rem;color:var(--ink-on-night-muted);">
+                Ronald Fabián Moreno Guzmán · Talento Humano, Desarrollo Organizacional &amp; Vibe Coding con IA
+            </p>
+        </div>
     </div>
 
-    <!-- Interactive Particle Background -->
-    <canvas id="particle-canvas" class="w-full h-full"></canvas>
-
-    <!-- Navigation -->
-    <nav class="fixed top-0 w-full z-50 bg-[#030303]/70 backdrop-blur-xl border-b border-white/5 transition-all duration-300">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 md:h-20 flex items-center justify-between">
-            <a href="#" class="text-white font-bold text-lg md:text-xl tracking-tighter flex items-center gap-2 z-50">
-                <span class="w-8 h-8 rounded-lg bg-gradient-to-tr from-blue-500 to-purple-600 flex items-center justify-center text-sm shadow-[0_0_15px_rgba(147,51,234,0.3)]">R</span>
-                RFMG
-            </a>
-            
-            <!-- Desktop Menu -->
-            <div class="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-300">
-                <a href="#perfil" class="hover:text-purple-400 transition-colors">Perfil</a>
-                <a href="#proyectos" class="text-purple-300 hover:text-purple-400 transition-colors flex items-center gap-1.5 font-semibold">
-                    <span class="w-1.5 h-1.5 rounded-full bg-purple-400 animate-ping"></span>
-                    Proyectos Digitales
-                </a>
-                <a href="#experiencia" class="hover:text-purple-400 transition-colors">Experiencia</a>
-                <a href="#educacion" class="hover:text-purple-400 transition-colors">Educación</a>
-                <a href="#habilidades" class="hover:text-purple-400 transition-colors">Ecosistema & Skills</a>
-                <a href="https://linkedin.com/in/ronald-fabian-moreno-guzman" target="_blank" rel="noopener noreferrer" class="btn-press px-5 py-2.5 rounded-full bg-white/5 border border-white/10 text-white font-medium hover:bg-white/10 transition-colors flex items-center gap-2 backdrop-blur-sm">
-                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                    Conectar
-                </a>
-            </div>
-
-            <!-- Mobile Hamburger Button -->
-            <button id="mobile-menu-btn" aria-label="Abrir menú de navegación" aria-expanded="false" class="btn-press md:hidden p-2 text-zinc-300 hover:text-white z-50 focus:outline-none">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-            </button>
-        </div>
-
-        <!-- Mobile Menu Overlay -->
-        <div id="mobile-menu" class="fixed top-0 left-0 w-full h-screen bg-[#030303]/95 backdrop-blur-2xl flex flex-col items-center justify-center gap-8 opacity-0 pointer-events-none transform -translate-y-4 md:hidden z-40">
-            <a href="#perfil" class="mobile-link text-2xl font-medium text-zinc-300 hover:text-white">Perfil</a>
-            <a href="#proyectos" class="mobile-link text-2xl font-semibold text-purple-400 hover:text-white">Proyectos Digitales</a>
-            <a href="#experiencia" class="mobile-link text-2xl font-medium text-zinc-300 hover:text-white">Experiencia</a>
-            <a href="#educacion" class="mobile-link text-2xl font-medium text-zinc-300 hover:text-white">Educación</a>
-            <a href="#habilidades" class="mobile-link text-2xl font-medium text-zinc-300 hover:text-white">Ecosistema & Skills</a>
-            <a href="https://linkedin.com/in/ronald-fabian-moreno-guzman" target="_blank" rel="noopener noreferrer" class="btn-press mt-4 px-8 py-3 rounded-full bg-white text-black font-semibold">
-                LinkedIn
-            </a>
-        </div>
-    </nav>
-
-    <!-- Contenido Principal -->
-    <main class="w-full max-w-5xl mx-auto px-4 sm:px-6 pt-32 pb-20 flex flex-col gap-24 sm:gap-32">
-        
-        <!-- Hero Section -->
-        <section class="flex flex-col md:flex-row items-center md:items-start gap-10 md:gap-16 pt-10 sm:pt-16">
-            <div class="flex-1 flex flex-col items-center md:items-start text-center md:text-left">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-xs sm:text-sm font-medium mb-6 reveal">
-                    <span class="w-2 h-2 rounded-full bg-purple-500 animate-pulse"></span>
-                    Líder de Talento Humano & DO | HRBP | People Analytics & HR Tech
-                </div>
-                
-                <h1 class="text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight mb-6 reveal reveal-delay-1 w-full leading-[1.08]">
-                    Estrategia Humana & <br class="hidden sm:block"/> 
-                    <span class="text-gradient-accent">Transformación Digital.</span>
-                </h1>
-                
-                <p class="text-zinc-400 text-base sm:text-lg md:text-xl max-w-2xl mb-8 reveal reveal-delay-2 leading-relaxed font-light">
-                    Hola, soy <strong class="text-white font-medium">Ronald Fabián Moreno Guzmán</strong>. Psicólogo, Especialista en Gestión del Talento Humano y en Gerencia de Productividad e Innovación (+10 años). Combino la dirección estratégica de Talento y Cultura (EX/CX) con el desarrollo de <span class="text-zinc-200 font-normal">soluciones web mediadas por IA, analítica predictiva y automatización Cloud</span>.
-                </p>
-
-                <!-- Quick Impact Metrics for Headhunters -->
-                <div class="grid grid-cols-3 gap-3 sm:gap-4 w-full mb-9 reveal reveal-delay-2">
-                    <div class="glass-card rounded-2xl p-3.5 sm:p-4 text-center md:text-left">
-                        <span class="block text-xl sm:text-2xl font-bold text-white">+10 Años</span>
-                        <span class="text-[11px] sm:text-xs text-zinc-400">Liderando Talento & DO</span>
-                    </div>
-                    <div class="glass-card rounded-2xl p-3.5 sm:p-4 text-center md:text-left">
-                        <span class="block text-xl sm:text-2xl font-bold text-purple-400">94% NPS</span>
-                        <span class="text-[11px] sm:text-xs text-zinc-400">Impacto EX/CX & Gamificación</span>
-                    </div>
-                    <div class="glass-card rounded-2xl p-3.5 sm:p-4 text-center md:text-left">
-                        <span class="block text-xl sm:text-2xl font-bold text-blue-400">HR Tech & IA</span>
-                        <span class="text-[11px] sm:text-xs text-zinc-400">Apps Web & People Analytics</span>
-                    </div>
-                </div>
-                
-                <div class="flex flex-col sm:flex-row flex-wrap gap-4 w-full reveal reveal-delay-3">
-                    <a href="#proyectos" class="btn-glow btn-press w-full sm:w-auto text-center px-7 py-4 rounded-full bg-white text-black font-semibold hover:bg-zinc-200 transition-colors shadow-[0_0_20px_rgba(255,255,255,0.2)]">
-                        Explorar Proyectos Digitales
-                    </a>
-                    <a href="#experiencia" class="btn-press w-full sm:w-auto text-center px-7 py-4 rounded-full bg-white/5 border border-white/15 text-white font-medium hover:bg-white/10 transition-colors backdrop-blur-md">
-                        Ver Trayectoria
-                    </a>
-                    <a href="https://wa.me/573105643224" target="_blank" rel="noopener noreferrer" class="btn-press w-full sm:w-auto text-center px-7 py-4 rounded-full bg-transparent border border-white/20 text-white font-medium hover:bg-white/10 transition-colors backdrop-blur-md flex items-center justify-center gap-2">
-                        <svg class="w-5 h-5 text-emerald-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 3.825 0 6.938 3.112 6.938 6.937 0 3.825-3.113 6.938-6.938 6.938z"/></svg>
-                        WhatsApp
-                    </a>
-                </div>
-            </div>
-
-            <!-- Profile Image -->
-            <div class="w-64 h-64 sm:w-80 sm:h-80 relative reveal reveal-delay-2 shrink-0 group mx-auto md:mx-0 z-20">
-                <div class="absolute inset-0 bg-gradient-to-tr from-blue-500 to-purple-600 rounded-full blur-2xl opacity-40 group-hover:opacity-60 transition-opacity duration-500"></div>
-                <div class="relative w-full h-full rounded-full bg-[#0f0f11] border-2 border-white/10 overflow-hidden shadow-2xl flex items-center justify-center">
-                    <img src="ronaldm.jpg" alt="Ronald Fabian Moreno Guzman" class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 z-30" onerror="this.onerror=null; this.src='https://placehold.co/400x400/0f0f11/c084fc?text=RF';">
-                </div>
-            </div>
-        </section>
-
-        <!-- Perfil Profesional Section -->
-        <section id="perfil" class="w-full pt-10">
-            <div class="mb-10 reveal">
-                <span class="text-xs font-semibold uppercase tracking-widest text-purple-400 block mb-2">Visión Ejecutiva & Diferencial</span>
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-3">Perfil Profesional</h2>
-                <p class="text-zinc-400 text-sm sm:text-base">Donde la psicología organizacional converge con la analítica de datos y el desarrollo digital.</p>
-            </div>
-            
-            <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-10 reveal relative overflow-hidden">
-                <div class="absolute top-0 right-0 w-64 h-64 bg-purple-500/10 rounded-full blur-3xl -mr-20 -mt-20 pointer-events-none"></div>
-                <p class="text-zinc-300 leading-relaxed sm:leading-loose text-base sm:text-lg font-light relative z-10 text-left">
-                    <strong class="text-white font-medium">Psicólogo, Especialista en Gestión del Talento Humano y Especialista en Gerencia de Productividad e Innovación</strong>, con más de 10 años liderando procesos estratégicos de transformación organizacional, gestión del talento y cultura. Experto en atracción y retención de talento, desarrollo organizacional (L&D), <span class="text-purple-300 font-normal">Employee & Candidate Experience (EX/CX)</span>, bienestar corporativo y <span class="text-blue-300 font-normal">People Analytics</span>.
-                    <br><br>
-                    Apasionado por la innovación y la transformación digital aplicada a las personas: combino la visión estratégica de Talento Humano con el <strong class="text-white font-medium">diseño y desarrollo de aplicaciones web mediadas por IA, modelos predictivos de rotación, dashboards interactivos (Power BI / Odoo) y soluciones automatizadas en la nube (GitHub, Cloud DB, Vercel, Netlify)</strong> que optimizan la toma de decisiones, fortalecen el engagement y mejoran la experiencia diaria de los equipos.
-                </p>
-            </div>
-        </section>
-
-        <!-- Proyectos Digitales & HR Tech -->
-        <section id="proyectos" class="w-full pt-10">
-            <div class="mb-12 reveal">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-300 text-xs font-medium mb-3">
-                    <span>Laboratorio de Producto Digital, IA &amp; Arquitectura $0</span>
-                </div>
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Proyectos Digitales &amp; HR Tech</h2>
-                <p class="text-zinc-400 text-sm sm:text-base max-w-3xl leading-relaxed">
-                    Ecosistema de aplicaciones web diseñadas, construidas y desplegadas de extremo a extremo en producción con <strong class="text-zinc-200 font-medium">$0 de costo fijo mensual</strong>. Cada proyecto traduce capacidades clave para la transformación organizacional: experiencia de usuario, analítica, gamificación L&amp;D, cumplimiento legal colombiano, seguridad OWASP y pagos reales.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                
-                <!-- Proyecto 1: Somnium14 | Trilow -->
-                <article class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between reveal relative overflow-hidden group border border-white/10 hover:border-purple-500/50">
-                    <div class="absolute -top-24 -right-24 w-52 h-52 bg-purple-500/15 rounded-full blur-3xl group-hover:bg-purple-500/25 transition-all pointer-events-none"></div>
-                    
-                    <div>
-                        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-                            <span class="px-3.5 py-1 rounded-full text-xs font-semibold bg-purple-500/15 text-purple-300 border border-purple-500/30 whitespace-nowrap">
-                                Producto Digital, UX Inmersivo &amp; Cloud $0
-                            </span>
-                            <span class="text-xs text-zinc-400 font-mono flex items-center gap-1.5 whitespace-nowrap">
-                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                                En Producción
+    <main>
+        <!-- HOJA 1: PORTADA EJECUTIVA (PAPEL) -->
+        <section id="inicio" data-sec="portada" data-tone="paper" class="sheet sheet-paper" style="padding-top:7.5rem;padding-bottom:4.5rem;">
+            <div class="sheet-inner">
+                <div class="hero-split">
+                    <div class="gsap-hero">
+                        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.75rem;margin-bottom:1.25rem;">
+                            <span class="eyebrow">Perfil Directivo &amp; Transformación Digital</span>
+                            <span style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.25rem 0.7rem;border-radius:999px;background:rgba(200,90,50,0.1);border:1px solid rgba(200,90,50,0.28);font-size:0.75rem;font-weight:600;color:var(--pen);white-space:nowrap;">
+                                Disponible para liderazgo estratégico
                             </span>
                         </div>
 
-                        <h3 class="text-2xl sm:text-3xl font-bold text-white mb-2 group-hover:text-purple-300 transition-colors">
-                            Somnium14 | Trilow
-                        </h3>
-                        <p class="text-xs sm:text-sm text-purple-300 font-medium mb-4">
-                            Experiencia Web Narrativa Interactiva · Creador, Product &amp; Full-Stack Builder
-                        </p>
+                        <h1 class="font-display" style="font-size:clamp(2.65rem, 6vw, 4.75rem);line-height:1.03;margin:0 0 1.25rem 0;color:var(--ink);">
+                            Estrategia Humana,<br>
+                            Cultura &amp; <span style="color:var(--pen);font-style:italic;">Producto con IA.</span>
+                        </h1>
 
-                        <p class="text-zinc-400 text-sm sm:text-base font-light leading-relaxed mb-5">
-                            Novela web inmersiva diseñada e implementada de extremo a extremo con Next.js, TypeScript y Cloudflare Workers ($0 de infraestructura). Combina secuencias cinematográficas al scroll, audio ambiental generativo, glosario contextual sin spoilers, control de acceso criptográfico por fases y validación real de pagos en servidor mediante Wompi y Bre-B.
-                        </p>
-
-                        <details class="project-details mb-6 rounded-2xl bg-white/[0.03] border border-white/10 px-4 py-3">
-                            <summary class="flex items-center justify-between cursor-pointer text-xs sm:text-sm font-medium text-purple-300 hover:text-purple-200 select-none">
-                                <span>Ver logros e impacto</span>
-                                <svg class="chevron-icon w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                            </summary>
-                            <ul class="mt-3 pt-3 border-t border-white/10 text-zinc-400 text-xs sm:text-sm font-light leading-relaxed space-y-2 list-disc list-inside">
-                                <li><strong class="text-zinc-200 font-medium">Arquitectura web y experiencia cinematográfica:</strong> Plataforma en Next.js (App Router), TypeScript y Tailwind CSS con secuencias interactivas por fotogramas al scroll (Canvas + GSAP + Lenis), streaming de video optimizado para móvil (HTTP 206) y sonido ambiental en tiempo real con Web Audio API.</li>
-                                <li><strong class="text-zinc-200 font-medium">Seguridad y control de acceso por fases:</strong> Sistema de umbrales con verificación por hashes en servidor, cookies firmadas (HMAC-SHA256), protección de propiedad intelectual y manejo estricto de secretos por variables de entorno.</li>
-                                <li><strong class="text-zinc-200 font-medium">Monetización y pagos reales:</strong> Pasarela Wompi con validación en servidor transacción por transacción, redirección automática por fase y flujo asistido para Bre-B, protegiendo datos sensibles en servidor.</li>
-                                <li><strong class="text-zinc-200 font-medium">Operación a costo $0:</strong> Despliegue y optimización en Cloudflare Workers manteniendo tiempos de carga ligeros y experiencia responsive en escritorio y celular.</li>
-                            </ul>
-                        </details>
-
-                        <div class="flex flex-wrap gap-2 mb-8">
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Next.js &amp; TypeScript</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Cloudflare Workers ($0)</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Canvas / GSAP / Lenis</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Web Audio API</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">HMAC-SHA256</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Wompi &amp; Bre-B</span>
-                        </div>
-                    </div>
-
-                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-3">
-                        <span class="text-xs text-zinc-400 truncate">somnium14.ronaldev.workers.dev</span>
-                        <a href="https://somnium14.ronaldev.workers.dev" target="_blank" rel="noopener noreferrer" class="btn-press shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-purple-500 to-indigo-600 text-white text-xs sm:text-sm font-semibold hover:opacity-95 transition-all shadow-[0_0_20px_rgba(147,51,234,0.3)] whitespace-nowrap">
-                            Explorar en Vivo
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Proyecto 2: BlackStories -->
-                <article class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between reveal relative overflow-hidden group border border-white/10 hover:border-pink-500/50">
-                    <div class="absolute -top-24 -right-24 w-52 h-52 bg-pink-500/15 rounded-full blur-3xl group-hover:bg-pink-500/25 transition-all pointer-events-none"></div>
-                    
-                    <div>
-                        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-                            <span class="px-3.5 py-1 rounded-full text-xs font-semibold bg-pink-500/15 text-pink-300 border border-pink-500/30 whitespace-nowrap">
-                                Gamificación L&amp;D &amp; PWA Tiempo Real
-                            </span>
-                            <span class="text-xs text-zinc-400 font-mono flex items-center gap-1.5 whitespace-nowrap">
-                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                                En Producción
+                        <div style="margin-bottom:1.5rem;font-size:1.05rem;font-weight:600;color:var(--ink);">
+                            Ronald Fabián Moreno Guzmán —
+                            <span class="pen-mark" style="padding:0.1rem 0.4rem;color:var(--pen);">
+                                Líder de Talento Humano, DO &amp; People Analytics
+                                <svg class="pen-svg" viewBox="0 0 380 46" preserveAspectRatio="none" aria-hidden="true">
+                                    <path class="pen-stroke" d="M24,7 C115,1 325,2 368,18 C377,26 348,41 190,42 C38,43 6,31 12,18 C17,9 65,5 120,5" />
+                                </svg>
                             </span>
                         </div>
 
-                        <h3 class="text-2xl sm:text-3xl font-bold text-white mb-2 group-hover:text-pink-300 transition-colors">
-                            BlackStories
-                        </h3>
-                        <p class="text-xs sm:text-sm text-pink-300 font-medium mb-4">
-                            Juego Web Multijugador e Instalable (PWA) · Creador &amp; Desarrollador
+                        <p style="font-size:1.05rem;color:var(--ink-muted);max-width:60ch;margin:0 0 1.75rem 0;line-height:1.75;">
+                            Psicólogo y doble Especialista (Gestión Humana · Productividad e Innovación) con <strong style="color:var(--ink);">+10 años liderando Talento, Cultura (EX/CX) y Desarrollo Organizacional</strong>. No soy desarrollador tradicional: uso <strong style="color:var(--ink);">Vibe Coding con Inteligencia Artificial</strong> para convertir retos de negocio y personas en aplicaciones web reales en producción con <strong style="color:var(--ink);">$0 de costo fijo</strong>.
                         </p>
 
-                        <p class="text-zinc-400 text-sm sm:text-base font-light leading-relaxed mb-5">
-                            Aplicación web en tiempo real para dinámicas grupales de pensamiento lateral y formación corporativa (2 a 80 jugadores). Integra sincronización anfitrión/espejo en vivo, apertura cinematográfica en Canvas, pasarela de pagos colombiana (Wompi y Bre-B) con desbloqueo automático y panel administrador en vivo a $0 de costo fijo.
-                        </p>
-
-                        <details class="project-details mb-6 rounded-2xl bg-white/[0.03] border border-white/10 px-4 py-3">
-                            <summary class="flex items-center justify-between cursor-pointer text-xs sm:text-sm font-medium text-pink-300 hover:text-pink-200 select-none">
-                                <span>Ver logros e impacto</span>
-                                <svg class="chevron-icon w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                            </summary>
-                            <ul class="mt-3 pt-3 border-t border-white/10 text-zinc-400 text-xs sm:text-sm font-light leading-relaxed space-y-2 list-disc list-inside">
-                                <li><strong class="text-zinc-200 font-medium">Sincronización multijugador en vivo:</strong> Arquitectura anfitrión/espejo (Sherlock y Detectives) mediante Firebase Realtime Database con control de sala, pausa y bloqueo táctil para jugadores.</li>
-                                <li><strong class="text-zinc-200 font-medium">Experiencia audiovisual y modo offline:</strong> Apertura animada de 90 fotogramas en HTML5 Canvas, audio ambiental procedural (Tone.js), tutorial interactivo con voz neuronal (Gemini TTS) e instalación móvil offline (Service Worker).</li>
-                                <li><strong class="text-zinc-200 font-medium">Monetización automatizada y autogestión:</strong> Integración con Wompi (PSE, Nequi, tarjetas) y Bre-B con validación automática de pagos y panel administrador oculto mediante funciones serverless en Vercel.</li>
-                                <li><strong class="text-zinc-200 font-medium">Seguridad y cumplimiento legal ($0):</strong> Cabeceras HTTP de endurecimiento (CSP, HSTS), validación de credenciales en servidor sin exposición de claves y cumplimiento de normativa colombiana (Ley 1581 y Ley 1480).</li>
-                            </ul>
-                        </details>
-
-                        <div class="flex flex-wrap gap-2 mb-8">
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">HTML5 Canvas</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Firebase Realtime DB</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Vercel Serverless</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">PWA Offline</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Tone.js &amp; Gemini TTS</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Wompi API</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">CSP / OWASP</span>
-                        </div>
-                    </div>
-
-                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-3">
-                        <span class="text-xs text-zinc-400 truncate">blackstories-two.vercel.app</span>
-                        <a href="https://blackstories-two.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-press shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-pink-500 to-purple-600 text-white text-xs sm:text-sm font-semibold hover:opacity-95 transition-all shadow-[0_0_20px_rgba(236,72,153,0.3)] whitespace-nowrap">
-                            Explorar en Vivo
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Proyecto 3: Criterio Laboral -->
-                <article class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between reveal relative overflow-hidden group border border-white/10 hover:border-emerald-500/50">
-                    <div class="absolute -top-24 -right-24 w-52 h-52 bg-emerald-500/15 rounded-full blur-3xl group-hover:bg-emerald-500/25 transition-all pointer-events-none"></div>
-                    
-                    <div>
-                        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-                            <span class="px-3.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 whitespace-nowrap">
-                                Legal Tech Laboral &amp; Cumplimiento
-                            </span>
-                            <span class="text-xs text-zinc-400 font-mono flex items-center gap-1.5 whitespace-nowrap">
-                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                                En Producción
-                            </span>
-                        </div>
-
-                        <h3 class="text-2xl sm:text-3xl font-bold text-white mb-2 group-hover:text-emerald-300 transition-colors">
-                            Criterio Laboral
-                        </h3>
-                        <p class="text-xs sm:text-sm text-emerald-300 font-medium mb-4">
-                            Plataforma Web de Consultoría Jurídica Laboral &amp; Prevención Corporativa (2026)
-                        </p>
-
-                        <p class="text-zinc-400 text-sm sm:text-base font-light leading-relaxed mb-5">
-                            Rediseño y publicación de la plataforma digital de una consultora laboral corporativa, transformando un borrador inicial en un sitio interactivo operativo a $0 de costo fijo mensual. Integra portada interactiva Glyph Portal, agendamiento inteligente (Cal.com), pagos en línea en Colombia (Wompi), confirmaciones automáticas y blindaje legal colombiano.
-                        </p>
-
-                        <details class="project-details mb-6 rounded-2xl bg-white/[0.03] border border-white/10 px-4 py-3">
-                            <summary class="flex items-center justify-between cursor-pointer text-xs sm:text-sm font-medium text-emerald-300 hover:text-emerald-200 select-none">
-                                <span>Ver logros e impacto</span>
-                                <svg class="chevron-icon w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                            </summary>
-                            <ul class="mt-3 pt-3 border-t border-white/10 text-zinc-400 text-xs sm:text-sm font-light leading-relaxed space-y-2 list-disc list-inside">
-                                <li><strong class="text-zinc-200 font-medium">Estrategia y diseño UX/UI:</strong> Definición de posicionamiento de marca, estructura de servicios (Empresas y Personas), portada interactiva Glyph Portal y panel lateral de agendamiento en 5 pasos.</li>
-                                <li><strong class="text-zinc-200 font-medium">Arquitectura operativa a $0 mensual:</strong> Despliegue continuo en Vercel conectado con pasarela colombiana (Wompi), calendario inteligente sin dobles reservas (Cal.com) y confirmación automática por correo electrónico.</li>
-                                <li><strong class="text-zinc-200 font-medium">Seguridad y blindaje jurídico:</strong> Controles técnicos OWASP (cabeceras de seguridad HTTP, protección contra abuso en formularios y validación en servidor) y cumplimiento legal colombiano (Leyes 1581, 1480 / SIC y 1123, más gestión de cookies con consentimiento previo).</li>
-                            </ul>
-                        </details>
-
-                        <div class="flex flex-wrap gap-2 mb-8">
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">UX/UI &amp; Glyph Portal</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Vercel ($0)</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Cal.com</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Wompi</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">OWASP / Cabeceras HTTP</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Leyes 1581, 1480 y 1123</span>
-                        </div>
-                    </div>
-
-                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-3">
-                        <span class="text-xs text-zinc-400 truncate">criterio-laboral.vercel.app</span>
-                        <a href="https://criterio-laboral.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-press shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-xs sm:text-sm font-semibold hover:opacity-95 transition-all shadow-[0_0_20px_rgba(16,185,129,0.3)] whitespace-nowrap">
-                            Explorar en Vivo
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Proyecto 4: Halo Match -->
-                <article class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between reveal relative overflow-hidden group border border-white/10 hover:border-blue-500/50">
-                    <div class="absolute -top-24 -right-24 w-52 h-52 bg-blue-500/15 rounded-full blur-3xl group-hover:bg-blue-500/25 transition-all pointer-events-none"></div>
-                    
-                    <div>
-                        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-                            <span class="px-3.5 py-1 rounded-full text-xs font-semibold bg-blue-500/15 text-blue-300 border border-blue-500/30 whitespace-nowrap">
-                                People Analytics, Bot Discord &amp; Coach IA
-                            </span>
-                            <span class="text-xs text-zinc-400 font-mono flex items-center gap-1.5 whitespace-nowrap">
-                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                                En Producción
-                            </span>
-                        </div>
-
-                        <h3 class="text-2xl sm:text-3xl font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
-                            Halo Match
-                        </h3>
-                        <p class="text-xs sm:text-sm text-blue-300 font-medium mb-4">
-                            Ecosistema Web Competitivo, Torneos (PWA), Bot de Discord &amp; Coach IA
-                        </p>
-
-                        <p class="text-zinc-400 text-sm sm:text-base font-light leading-relaxed mb-5">
-                            Aplicación web progresiva (PWA) desplegada en producción con arquitectura $0 (Vercel Serverless + Firebase) que traslada la analítica de desempeño al entorno competitivo: balanceo algorítmico de equipos, gestión automatizada de torneos en tiempo real integrada con Discord, análisis táctico con Google Gemini y autenticación OAuth2.
-                        </p>
-
-                        <details class="project-details mb-6 rounded-2xl bg-white/[0.03] border border-white/10 px-4 py-3">
-                            <summary class="flex items-center justify-between cursor-pointer text-xs sm:text-sm font-medium text-blue-300 hover:text-blue-200 select-none">
-                                <span>Ver logros e impacto</span>
-                                <svg class="chevron-icon w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                            </summary>
-                            <ul class="mt-3 pt-3 border-t border-white/10 text-zinc-400 text-xs sm:text-sm font-light leading-relaxed space-y-2 list-disc list-inside">
-                                <li><strong class="text-zinc-200 font-medium">Producto y Arquitectura Full-Stack ($0):</strong> PWA responsive con 12 funciones serverless en Vercel y base de datos en Firebase Firestore, operando continuamente sin costos de infraestructura.</li>
-                                <li><strong class="text-zinc-200 font-medium">Autenticación y Seguridad:</strong> Inicio de sesión directo con Google OAuth2 y Discord OAuth2 (cookies HttpOnly firmadas con HMAC), cabeceras HTTP (CSP, HSTS), rate limiting, CORS estricto y cumplimiento de Ley 1581.</li>
-                                <li><strong class="text-zinc-200 font-medium">Automatización e IA:</strong> Coach IA con Google Gemini (con respaldo determinista local), bot bidireccional en Discord (Parcero Bot) para brackets y notificaciones, y agregación de estadísticas en vivo desde múltiples fuentes externas con caché inteligente.</li>
-                                <li><strong class="text-zinc-200 font-medium">Comunidad y Pagos:</strong> Sistema de temporadas, votación comunitaria anti-trampa (control por red/IP y quórum), ranking MVP y canal de aportes voluntarios con Wompi y Salón de la Fama.</li>
-                            </ul>
-                        </details>
-
-                        <div class="flex flex-wrap gap-2 mb-8">
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Vercel Serverless</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Firebase Firestore</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">OAuth 2.0 (Google/Discord)</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Google Gemini API</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Discord API</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">PWA &amp; Three.js</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">Wompi</span>
-                            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] text-zinc-300">CSP / OWASP</span>
-                        </div>
-                    </div>
-
-                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-3">
-                        <span class="text-xs text-zinc-400 truncate">halomatch.vercel.app</span>
-                        <a href="https://halomatch.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-press shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-blue-500 to-indigo-600 text-white text-xs sm:text-sm font-semibold hover:opacity-95 transition-all shadow-[0_0_20px_rgba(59,130,246,0.3)] whitespace-nowrap">
-                            Explorar en Vivo
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Proyecto 5: Soluciones Corporativas HR Tech (Kiko & Modelos Predictivos) -->
-                <div class="glass-card rounded-3xl p-6 sm:p-8 lg:col-span-2 reveal relative overflow-hidden border border-white/10">
-                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
-                        <div class="space-y-3 max-w-3xl">
-                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/15 border border-purple-500/30 text-purple-300 text-xs font-semibold">
-                                Innovación Aplicada en Gestión Humana (Alianza Educativa &amp; Colsubsidio)
+                        <!-- KPIs Ejecutivos para Headhunters -->
+                        <div class="grid-3" style="margin-bottom:2rem;">
+                            <div class="card-paper" style="padding:1rem 1.15rem;">
+                                <div class="font-display" style="font-size:1.85rem;line-height:1.1;color:var(--ink);">+10 Años</div>
+                                <div style="font-size:0.78rem;color:var(--ink-muted);margin-top:0.2rem;">Liderando Talento, DO &amp; HRBP</div>
                             </div>
-                            <h3 class="text-xl sm:text-2xl font-bold text-white">
-                                App Web Corporativa 'Kiko', Modelos Web Predictivos de Rotación &amp; Laboratorios IA
-                            </h3>
-                            <p class="text-zinc-400 text-sm sm:text-base font-light leading-relaxed">
-                                Desarrollo e implementación de aplicaciones web internas para <strong class="text-zinc-200 font-normal">predecir la rotación de colaboradores</strong> (en alianza con la U. de los Andes) anticipando planes de fidelización; creación de la app web <strong class="text-zinc-200 font-normal">'Kiko'</strong> como movilizador digital de bienestar (integrada automáticamente al chat de los colaboradores con analítica de usabilidad en tiempo real); y diseño de programas de <strong class="text-zinc-200 font-normal">aprendizaje de inglés y empleabilidad mediados por IA</strong>.
+                            <div class="card-paper" style="padding:1rem 1.15rem;">
+                                <div class="font-display" style="font-size:1.85rem;line-height:1.1;color:var(--pen);">94% NPS</div>
+                                <div style="font-size:0.78rem;color:var(--ink-muted);margin-top:0.2rem;">3.250+ colocaciones &amp; EX/CX</div>
+                            </div>
+                            <div class="card-paper" style="padding:1rem 1.15rem;">
+                                <div class="font-display" style="font-size:1.85rem;line-height:1.1;color:var(--ink);">4+ Apps</div>
+                                <div style="font-size:0.78rem;color:var(--ink-muted);margin-top:0.2rem;">Vibe Coding en producción ($0)</div>
+                            </div>
+                        </div>
+
+                        <div class="no-print" style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+                            <a href="#proyectos" class="btn-press" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.85rem 1.45rem;border-radius:999px;background:var(--night);color:var(--ink-on-night);text-decoration:none;font-size:0.88rem;font-weight:600;">
+                                Ver Laboratorio IA &amp; Casos
+                                <span aria-hidden="true">→</span>
+                            </a>
+                            <a href="#experiencia" class="btn-press" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.85rem 1.35rem;border-radius:999px;background:transparent;border:1.5px solid rgba(30,27,24,0.28);color:var(--ink);text-decoration:none;font-size:0.88rem;font-weight:600;">
+                                Trayectoria (+10 años)
+                            </a>
+                            <button id="print-pdf-btn" type="button" class="btn-press" style="display:inline-flex;align-items:center;gap:0.45rem;padding:0.85rem 1.25rem;border-radius:999px;background:rgba(200,90,50,0.1);border:1px solid rgba(200,90,50,0.32);color:var(--pen);font-size:0.86rem;font-weight:600;cursor:pointer;">
+                                Guardar PDF
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta Editorial Lateral (Resumen Ejecutivo de 1 vistazo) -->
+                    <aside class="card-paper gsap-hero" style="padding:1.65rem;background:rgba(234,228,216,0.65);">
+                        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.1rem;">
+                            <span class="eyebrow">Ficha de Hunting</span>
+                            <span class="font-hand" style="font-size:1.3rem;color:var(--pen);font-weight:600;">Bogotá · Global</span>
+                        </div>
+                        <dl style="margin:0;display:grid;gap:0.9rem;font-size:0.88rem;">
+                            <div style="padding-bottom:0.75rem;border-bottom:1px solid var(--paper-border);">
+                                <dt style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--ink-muted);">Roles Objetivo</dt>
+                                <dd style="margin:0.2rem 0 0 0;font-weight:600;color:var(--ink);">Gerencia / Coordinación de Talento Humano, HRBP Senior, People Analytics &amp; Transformación Digital HR</dd>
+                            </div>
+                            <div style="padding-bottom:0.75rem;border-bottom:1px solid var(--paper-border);">
+                                <dt style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--ink-muted);">Diferencial Único</dt>
+                                <dd style="margin:0.2rem 0 0 0;color:var(--ink-muted);">Diseño e implemento soluciones digitales reales con IA (sin depender de largos ciclos de TI) manteniendo rigor psicométrico, analítico y legal.</dd>
+                            </div>
+                            <div style="display:flex;flex-wrap:wrap;gap:0.5rem;padding-top:0.25rem;">
+                                <a href="https://linkedin.com/in/ronald-fabian-moreno-guzman" target="_blank" rel="noopener noreferrer" class="btn-press" style="padding:0.45rem 0.9rem;border-radius:999px;background:#FFFFFF;border:1px solid var(--paper-border);color:var(--ink);text-decoration:none;font-size:0.8rem;font-weight:600;">LinkedIn ↗</a>
+                                <a href="https://wa.me/573105643224" target="_blank" rel="noopener noreferrer" class="btn-press" style="padding:0.45rem 0.9rem;border-radius:999px;background:#FFFFFF;border:1px solid var(--paper-border);color:var(--ink);text-decoration:none;font-size:0.8rem;font-weight:600;">WhatsApp ↗</a>
+                                <a href="mailto:ronaldf18@hotmail.com" class="btn-press" style="padding:0.45rem 0.9rem;border-radius:999px;background:#FFFFFF;border:1px solid var(--paper-border);color:var(--ink);text-decoration:none;font-size:0.8rem;font-weight:600;">Email</a>
+                            </div>
+                        </dl>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOJA 2: PERFIL & RETRATO (PAPEL CON SEPARADOR EDITORIAL) -->
+        <section id="perfil" data-sec="perfil" data-tone="paper" class="sheet sheet-paper" style="border-top:1px solid var(--paper-border);">
+            <div class="sheet-inner">
+                <div class="profile-split">
+                    <!-- Retrato con anotaciones manuscritas -->
+                    <div class="gsap-reveal" style="max-width:340px;margin:0 auto;width:100%;">
+                        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;margin-bottom:0.65rem;padding:0 0.25rem;">
+                            <span class="font-hand" style="font-size:1.25rem;color:var(--pen);font-weight:600;">↘ Estrategia Humana</span>
+                            <span class="font-hand" style="font-size:1.25rem;color:var(--pen);font-weight:600;">Vibe Coding con IA ↙</span>
+                        </div>
+
+                        <div class="portrait-ring">
+                            <div class="portrait-frame">
+                                <img src="ronaldm.jpg" alt="Ronald Fabián Moreno Guzmán" onerror="this.onerror=null;this.style.display='none';">
+                            </div>
+                        </div>
+
+                        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.35rem 1.1rem;margin-top:0.75rem;padding:0 0.25rem;text-align:center;">
+                            <span class="font-hand" style="font-size:1.2rem;color:var(--ink-muted);">↗ People Analytics</span>
+                            <span class="font-hand" style="font-size:1.2rem;color:var(--ink-muted);">Cultura EX / CX</span>
+                            <span class="font-hand" style="font-size:1.2rem;color:var(--pen);font-weight:600;">Arquitectura $0 ↖</span>
+                        </div>
+                    </div>
+
+                    <!-- Bio ejecutiva con marcas de pluma -->
+                    <div class="gsap-reveal">
+                        <span class="eyebrow" style="display:block;margin-bottom:0.6rem;">Visión Ejecutiva &amp; Diferencial</span>
+                        <h2 class="font-display" style="font-size:clamp(2rem, 4vw, 3rem);line-height:1.1;margin:0 0 1.4rem 0;">
+                            Donde la psicología organizacional se vuelve producto digital.
+                        </h2>
+
+                        <div style="font-size:1.02rem;color:var(--ink-muted);line-height:1.8;display:grid;grid-template-columns:minmax(0,1fr);gap:1.15rem;max-width:62ch;">
+                            <p style="margin:0;">
+                                Soy <strong style="color:var(--ink);">Psicólogo, Especialista en Gestión del Talento Humano y Especialista en Gerencia de Productividad e Innovación</strong>. Durante más de una década he dirigido procesos estratégicos de atracción, retención, desarrollo organizacional (L&amp;D), bienestar corporativo y
+                                <span class="pen-mark" style="color:var(--ink);font-weight:600;">
+                                    Employee Experience (EX/CX)
+                                    <svg class="pen-under-svg" viewBox="0 0 220 12" preserveAspectRatio="none" aria-hidden="true">
+                                        <path class="pen-stroke" d="M2,7 C65,3 145,9 216,4" />
+                                    </svg>
+                                </span>.
+                            </p>
+                            <p style="margin:0;">
+                                Mi valor agregado para una organización moderna es cerrar la brecha entre la estrategia de personas y la ejecución tecnológica. Sin ser ingeniero de software tradicional, domino el <strong style="color:var(--ink);">Vibe Coding asistido por IA</strong> para diseñar, prototipar y llevar a producción herramientas reales: desde <strong style="color:var(--ink);">modelos predictivos de rotación</strong> y tableros en Power BI / Odoo hasta plataformas web con IA, pagos reales y seguridad normativa a
+                                <span class="pen-mark" style="color:var(--pen);font-weight:600;padding:0 0.35rem;">
+                                    $0 de costo fijo
+                                    <svg class="pen-svg" viewBox="0 0 160 40" preserveAspectRatio="none" aria-hidden="true">
+                                        <path class="pen-stroke" d="M16,8 C52,2 128,3 148,16 C155,24 134,36 78,37 C22,38 5,27 10,16" />
+                                    </svg>
+                                </span>.
                             </p>
                         </div>
-                        <div class="shrink-0 flex flex-col sm:flex-row md:flex-col gap-3">
-                            <div class="px-4 py-3 rounded-2xl bg-white/[0.04] border border-white/10 text-center">
-                                <span class="block text-lg font-bold text-purple-400">End-to-End</span>
-                                <span class="text-xs text-zinc-400">Odoo ERP + Dashboards</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOJA 3: TRAYECTORIA PROFESIONAL (NOCHE PETRÓLEO) -->
+        <section id="experiencia" data-sec="trayectoria" data-tone="night" class="sheet sheet-night">
+            <div class="sheet-inner">
+                <div class="gsap-reveal" style="margin-bottom:3rem;">
+                    <span class="eyebrow" style="display:block;margin-bottom:0.55rem;">Trayectoria de Impacto</span>
+                    <h2 class="font-display" style="font-size:clamp(2.1rem, 4.5vw, 3.3rem);line-height:1.08;margin:0 0 0.75rem 0;">
+                        Experiencia Profesional
+                    </h2>
+                    <p class="muted-text" style="color:var(--ink-on-night-muted);margin:0;max-width:58ch;">
+                        Más de 10 años liderando equipos, procesos de selección de alto volumen y transformación cultural basada en datos.
+                    </p>
+                </div>
+
+                <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;">
+                    <!-- Cargo 1 -->
+                    <article class="card-night gsap-reveal" style="padding:1.75rem;">
+                        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.5rem;margin-bottom:0.5rem;">
+                            <span class="eyebrow">Feb 2026 — Actualmente</span>
+                            <span style="font-size:0.82rem;color:var(--ink-on-night-muted);">Alianza Educativa · Bogotá D.C.</span>
+                        </div>
+                        <h3 class="font-display" style="font-size:1.55rem;margin:0 0 1rem 0;">Coordinador de Talento Humano</h3>
+                        <ul class="muted-text" style="margin:0;padding-left:1.15rem;color:var(--ink-on-night-muted);display:grid;gap:0.65rem;font-size:0.95rem;">
+                            <li><strong style="color:var(--ink-on-night);">People Analytics y Apps Predictivas de Rotación:</strong> Diseño e implemento la estrategia de analítica (en alianza con la Universidad de los Andes) mediante tableros ejecutivos y aplicaciones web para anticipar fuga de talento y activar planes focalizados de retención.</li>
+                            <li><strong style="color:var(--ink-on-night);">App Web 'Kiko' y Automatización de Bienestar:</strong> Creé e implementé la app web corporativa <em>'Kiko'</em> (programa <em>'Cuidando a los Cuidadores'</em>), conectada al chat de los colaboradores con analítica de adopción en tiempo real.</li>
+                            <li><strong style="color:var(--ink-on-night);">Protocolo de Salud Mental (PAP y Código Dorado):</strong> Estructuré el protocolo institucional de Primeros Auxilios Psicológicos y Código Dorado para contención oportuna de casos sensibles.</li>
+                            <li><strong style="color:var(--ink-on-night);">Ciclo de Vida EX y Odoo ERP:</strong> Rediseño del journey completo (selección por competencias, onboarding, desarrollo, desempeño y salida) integrado en <strong style="color:var(--ink-on-night);">Odoo ERP de talento</strong> con trazabilidad en tiempo real.</li>
+                        </ul>
+                    </article>
+
+                    <!-- Cargo 2 -->
+                    <article class="card-night gsap-reveal" style="padding:1.75rem;">
+                        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.5rem;margin-bottom:0.5rem;">
+                            <span class="eyebrow">Nov 2025 — Ene 2026</span>
+                            <span style="font-size:0.82rem;color:var(--ink-on-night-muted);">Kuepa Edutech (Socios Talento Capital) · Bogotá D.C.</span>
+                        </div>
+                        <h3 class="font-display" style="font-size:1.55rem;margin:0 0 1rem 0;">Gestor Empresarial / Empleabilidad (OPS)</h3>
+                        <ul class="muted-text" style="margin:0;padding-left:1.15rem;color:var(--ink-on-night-muted);display:grid;gap:0.55rem;font-size:0.95rem;">
+                            <li><strong style="color:var(--ink-on-night);">Analítica de Bases Masivas:</strong> Gestión, depuración y segmentación de +14.000 registros de talento con tableros de seguimiento para toma de decisiones.</li>
+                            <li><strong style="color:var(--ink-on-night);">Alianzas B2B y Matching Laboral:</strong> Prospección corporativa para vinculación efectiva, optimizando validación de vacantes y tiempos de colocación.</li>
+                        </ul>
+                    </article>
+
+                    <!-- Cargo 3 -->
+                    <article class="card-night gsap-reveal" style="padding:1.75rem;">
+                        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.5rem;margin-bottom:0.5rem;">
+                            <span class="eyebrow">Sep 2019 — Oct 2025 (6 años 2 meses)</span>
+                            <span style="font-size:0.82rem;color:var(--ink-on-night-muted);">Colsubsidio · Bogotá D.C.</span>
+                        </div>
+                        <h3 class="font-display" style="font-size:1.55rem;margin:0 0 1rem 0;">Jefe de Centro de Empleo y Talento</h3>
+                        <ul class="muted-text" style="margin:0;padding-left:1.15rem;color:var(--ink-on-night-muted);display:grid;gap:0.55rem;font-size:0.95rem;">
+                            <li><strong style="color:var(--ink-on-night);">Operación y Resultados de Alto Impacto:</strong> Dirección de equipos, operación y alianzas logrando +6.000 atenciones y <strong style="color:var(--ink-on-night);">3.250 colocaciones efectivas con NPS del 94% e Índice de Satisfacción del 96%</strong>.</li>
+                            <li><strong style="color:var(--ink-on-night);">Top 5 Proyectos más Innovadores (2023):</strong> Lideré el modelo de orientación grupal gamificado (+20.000 personas atendidas anualmente con NPS 94%).</li>
+                            <li><strong style="color:var(--ink-on-night);">Formación Mediada por IA &amp; Canal Virtual:</strong> Programa de inglés con laboratorios conversacionales IA y simulaciones de entrevista (+800 diagnósticos, 300 horas); rediseño UX del canal virtual para +10.000 usuarios anuales.</li>
+                        </ul>
+                    </article>
+
+                    <!-- Cargos previos en grilla compacta de 2 columnas -->
+                    <div class="grid-2">
+                        <article class="card-night gsap-reveal" style="padding:1.5rem;">
+                            <div class="eyebrow" style="margin-bottom:0.35rem;">Sep 2016 — Sep 2019 (3 años)</div>
+                            <h3 class="font-display" style="font-size:1.35rem;margin:0 0 0.25rem 0;">Orientador e Intermediador Laboral</h3>
+                            <p style="font-size:0.84rem;color:var(--ink-on-night-muted);margin:0 0 0.85rem 0;">Colsubsidio · Bogotá D.C.</p>
+                            <p class="muted-text" style="margin:0;font-size:0.9rem;color:var(--ink-on-night-muted);">
+                                Assessment Center y psicometría (DISC, Nawaiam). Tableros en Power BI / Data Studio. Analista QA y Conversión Web enfocada en UX; miembro del Semillero de Transformación Digital (Scrum, Analítica).
+                            </p>
+                        </article>
+
+                        <article class="card-night gsap-reveal" style="padding:1.5rem;">
+                            <div class="eyebrow" style="margin-bottom:0.35rem;">Sep 2015 — Jun 2016</div>
+                            <h3 class="font-display" style="font-size:1.35rem;margin:0 0 0.25rem 0;">Profesional de Selección</h3>
+                            <p style="font-size:0.84rem;color:var(--ink-on-night-muted);margin:0 0 0.85rem 0;">Cooperativa Epsifarma – Cepain IPS</p>
+                            <p class="muted-text" style="margin:0;font-size:0.9rem;color:var(--ink-on-night-muted);">
+                                Evaluación nacional por competencias en sector salud y farmacéutico. Diseño de Assessment Centers, psicometría (DISC Tims, 16PF, CMT) y mejora del Candidate Experience (CX).
+                            </p>
+                        </article>
+
+                        <article class="card-night gsap-reveal" style="padding:1.5rem;">
+                            <div class="eyebrow" style="margin-bottom:0.35rem;">Jun 2014 — Sep 2015</div>
+                            <h3 class="font-display" style="font-size:1.35rem;margin:0 0 0.25rem 0;">Profesional de Selección IT &amp; Salud</h3>
+                            <p style="font-size:0.84rem;color:var(--ink-on-night-muted);margin:0 0 0.85rem 0;">HeOn Health Online – IAC Gestión</p>
+                            <p class="muted-text" style="margin:0;font-size:0.9rem;color:var(--ink-on-night-muted);">
+                                Atracción de perfiles TI (Java, .NET, SQL/Oracle, Data Warehouse, Arquitectos ITIL) y clínicos. Certificación en diagnóstico comportamental DISC Tims.
+                            </p>
+                        </article>
+
+                        <article class="card-night gsap-reveal" style="padding:1.5rem;">
+                            <div class="eyebrow" style="margin-bottom:0.35rem;">Dic 2012 — Abr 2014</div>
+                            <h3 class="font-display" style="font-size:1.35rem;margin:0 0 0.25rem 0;">Psicólogo de Selección &amp; Capacitador</h3>
+                            <p style="font-size:0.84rem;color:var(--ink-on-night-muted);margin:0 0 0.85rem 0;">ETIB S.A.S. &amp; Masivo Capital (TransMilenio)</p>
+                            <p class="muted-text" style="margin:0;font-size:0.9rem;color:var(--ink-on-night-muted);">
+                                Selección directiva, táctica y masiva operativa, diccionarios de competencias, indicadores en ERP JD Edwards y <strong style="color:var(--ink-on-night);">Capacitador Avalado por TransMilenio</strong>.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOJA 4: LABORATORIO DE INNOVACIÓN & VIBE CODING (PAPEL) -->
+        <section id="proyectos" data-sec="laboratorio ia" data-tone="paper" class="sheet sheet-paper">
+            <div class="sheet-inner">
+                <div class="gsap-reveal" style="margin-bottom:2.5rem;">
+                    <span class="eyebrow" style="display:block;margin-bottom:0.55rem;">De la idea al producto real con IA</span>
+                    <h2 class="font-display" style="font-size:clamp(2.1rem, 4.5vw, 3.3rem);line-height:1.08;margin:0 0 0.9rem 0;">
+                        Laboratorio de Vibe Coding &amp; Casos Reales
+                    </h2>
+                    <p style="color:var(--ink-muted);max-width:65ch;margin:0;font-size:1.02rem;line-height:1.75;">
+                        No soy desarrollador de software tradicional: dirijo arquitectura, experiencia de usuario, cumplimiento legal y métricas de negocio usando <strong style="color:var(--ink);">IA y Vibe Coding</strong> para lanzar soluciones funcionales en producción a <strong style="color:var(--ink);">$0 de costo fijo</strong>.
+                    </p>
+                </div>
+
+                <!-- Caso Corporativo Destacado (Puente directo con Talento Humano) -->
+                <article class="card-paper gsap-reveal" style="padding:1.75rem 2rem;margin-bottom:2rem;background:rgba(234,228,216,0.72);">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:0.75rem;">
+                        <span class="eyebrow">Caso Corporativo Aplicado · Alianza Educativa &amp; Colsubsidio</span>
+                        <span style="padding:0.25rem 0.7rem;border-radius:999px;background:#FFFFFF;border:1px solid var(--paper-border);font-size:0.75rem;font-weight:600;white-space:nowrap;">Impacto Interno en RRHH</span>
+                    </div>
+                    <h3 class="font-display" style="font-size:1.65rem;margin:0 0 0.65rem 0;">
+                        App Web 'Kiko', Modelos Predictivos de Rotación &amp; Laboratorios IA
+                    </h3>
+                    <p style="margin:0;color:var(--ink-muted);max-width:74ch;font-size:0.96rem;line-height:1.7;">
+                        Creación e implementación de herramientas web internas para <strong style="color:var(--ink);">predecir rotación de personal</strong> (alianza U. de los Andes) y anticipar acciones de fidelización; lanzamiento de la app <strong style="color:var(--ink);">'Kiko'</strong> conectada al chat corporativo para impulsar el bienestar y medir adopción en vivo; y diseño de rutas de formación en inglés y empleabilidad mediadas por IA.
+                    </p>
+                </article>
+
+                <!-- 4 Productos en Vivo -->
+                <div class="grid-2">
+                    <!-- 1. Somnium14 | Trilow -->
+                    <article class="card-paper gsap-reveal" style="padding:1.75rem;display:flex;flex-direction:column;justify-content:space-between;">
+                        <div>
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:1rem;">
+                                <span class="eyebrow">Producto Digital &amp; UX Inmersivo</span>
+                                <span style="font-size:0.75rem;font-weight:600;color:#1F6F5B;white-space:nowrap;">● En Producción · $0</span>
                             </div>
-                            <div class="px-4 py-3 rounded-2xl bg-white/[0.04] border border-white/10 text-center">
-                                <span class="block text-lg font-bold text-emerald-400">Data-Driven</span>
-                                <span class="text-xs text-zinc-400">Prevención de Fuga de Talento</span>
+                            <h3 class="font-display" style="font-size:1.65rem;margin:0 0 0.25rem 0;">Somnium14 | Trilow</h3>
+                            <p style="font-size:0.84rem;font-weight:600;color:var(--pen);margin:0 0 0.9rem 0;">Experiencia Web Narrativa Interactiva &amp; Monetización por Fases</p>
+                            <p style="font-size:0.94rem;color:var(--ink-muted);margin:0 0 1.15rem 0;line-height:1.7;">
+                                Diseñé y lancé de extremo a extremo una plataforma de lectura inmersiva con secuencias al scroll, audio ambiental adaptativo, glosario sin spoilers, control de acceso por fases y pagos reales en Colombia (Wompi y Bre-B) operando sin costo fijo en Cloudflare Workers.
+                            </p>
+
+                            <details class="project-details" style="margin-bottom:1.25rem;border:1px solid var(--paper-border);border-radius:12px;padding:0.7rem 0.95rem;background:rgba(243,239,230,0.65);">
+                                <summary style="display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-size:0.84rem;font-weight:600;color:var(--ink);">
+                                    <span>Ver logros de producto, seguridad y stack</span>
+                                    <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                                </summary>
+                                <ul style="margin:0.75rem 0 0 0;padding:0.75rem 0 0 1.1rem;border-top:1px solid var(--paper-border);font-size:0.84rem;color:var(--ink-muted);display:grid;gap:0.45rem;">
+                                    <li><strong style="color:var(--ink);">Experiencia cinematográfica:</strong> Next.js, TypeScript y Tailwind con secuencias por fotogramas al scroll (Canvas + GSAP + Lenis), streaming móvil HTTP 206 y Web Audio API.</li>
+                                    <li><strong style="color:var(--ink);">Seguridad de acceso:</strong> Umbrales verificados en servidor con hashes, cookies firmadas (HMAC-SHA256) y secretos protegidos en variables de entorno.</li>
+                                    <li><strong style="color:var(--ink);">Pagos reales:</strong> Integración Wompi (validación transacción por transacción) y flujo Bre-B con operación a $0 en Cloudflare Workers.</li>
+                                </ul>
+                            </details>
+                        </div>
+
+                        <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;padding-top:1rem;border-top:1px solid var(--paper-border);">
+                            <span style="font-size:0.78rem;color:var(--ink-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">somnium14.ronaldev.workers.dev</span>
+                            <a href="https://somnium14.ronaldev.workers.dev" target="_blank" rel="noopener noreferrer" class="btn-press" style="padding:0.55rem 1.05rem;border-radius:999px;background:var(--night);color:var(--ink-on-night);text-decoration:none;font-size:0.8rem;font-weight:600;white-space:nowrap;">
+                                Abrir Caso ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 2. BlackStories -->
+                    <article class="card-paper gsap-reveal" style="padding:1.75rem;display:flex;flex-direction:column;justify-content:space-between;">
+                        <div>
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:1rem;">
+                                <span class="eyebrow">Gamificación L&amp;D &amp; Tiempo Real</span>
+                                <span style="font-size:0.75rem;font-weight:600;color:#1F6F5B;white-space:nowrap;">● En Producción · $0</span>
                             </div>
+                            <h3 class="font-display" style="font-size:1.65rem;margin:0 0 0.25rem 0;">BlackStories</h3>
+                            <p style="font-size:0.84rem;font-weight:600;color:var(--pen);margin:0 0 0.9rem 0;">Aplicación Grupal Multijugador e Instalable (2 a 80 personas)</p>
+                            <p style="font-size:0.94rem;color:var(--ink-muted);margin:0 0 1.15rem 0;line-height:1.7;">
+                                Dinámica en vivo para entrenar pensamiento lateral y trabajo en equipo. Sincroniza anfitrión y jugadores en tiempo real (Modo Sherlock / Detectives), incluye tutorial con voz IA, modo offline móvil, pagos automáticos Wompi/Bre-B y cumplimiento legal colombiano.
+                            </p>
+
+                            <details class="project-details" style="margin-bottom:1.25rem;border:1px solid var(--paper-border);border-radius:12px;padding:0.7rem 0.95rem;background:rgba(243,239,230,0.65);">
+                                <summary style="display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-size:0.84rem;font-weight:600;color:var(--ink);">
+                                    <span>Ver logros de producto, seguridad y stack</span>
+                                    <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                                </summary>
+                                <ul style="margin:0.75rem 0 0 0;padding:0.75rem 0 0 1.1rem;border-top:1px solid var(--paper-border);font-size:0.84rem;color:var(--ink-muted);display:grid;gap:0.45rem;">
+                                    <li><strong style="color:var(--ink);">Sincronización en vivo:</strong> Firebase Realtime Database con control de sala, pausa y bloqueo anti-spoilers.</li>
+                                    <li><strong style="color:var(--ink);">Audiovisual &amp; PWA:</strong> Apertura de 90 fotogramas en Canvas, audio generativo (Tone.js), voz neuronal (Gemini TTS) e instalación offline.</li>
+                                    <li><strong style="color:var(--ink);">Autogestión &amp; Cumplimiento:</strong> Panel administrador serverless en Vercel, pagos Wompi (PSE/Nequi/tarjetas) y Bre-B, cabeceras CSP/HSTS y Leyes 1581 y 1480.</li>
+                                </ul>
+                            </details>
+                        </div>
+
+                        <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;padding-top:1rem;border-top:1px solid var(--paper-border);">
+                            <span style="font-size:0.78rem;color:var(--ink-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">blackstories-two.vercel.app</span>
+                            <a href="https://blackstories-two.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-press" style="padding:0.55rem 1.05rem;border-radius:999px;background:var(--night);color:var(--ink-on-night);text-decoration:none;font-size:0.8rem;font-weight:600;white-space:nowrap;">
+                                Abrir Caso ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 3. Criterio Laboral -->
+                    <article class="card-paper gsap-reveal" style="padding:1.75rem;display:flex;flex-direction:column;justify-content:space-between;">
+                        <div>
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:1rem;">
+                                <span class="eyebrow">Legal Tech Laboral · Colombia</span>
+                                <span style="font-size:0.75rem;font-weight:600;color:#1F6F5B;white-space:nowrap;">● En Producción · $0</span>
+                            </div>
+                            <h3 class="font-display" style="font-size:1.65rem;margin:0 0 0.25rem 0;">Criterio Laboral</h3>
+                            <p style="font-size:0.84rem;font-weight:600;color:var(--pen);margin:0 0 0.9rem 0;">Plataforma de Consultoría Jurídica Laboral &amp; Prevención Corporativa</p>
+                            <p style="font-size:0.94rem;color:var(--ink-muted);margin:0 0 1.15rem 0;line-height:1.7;">
+                                Rediseñé la estrategia digital y UX/UI de una firma laboral (Empresas y Personas), conectando portada interactiva, agendamiento en 5 pasos sin dobles reservas, cobros en línea en Colombia, correos automáticos y blindaje jurídico integral.
+                            </p>
+
+                            <details class="project-details" style="margin-bottom:1.25rem;border:1px solid var(--paper-border);border-radius:12px;padding:0.7rem 0.95rem;background:rgba(243,239,230,0.65);">
+                                <summary style="display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-size:0.84rem;font-weight:600;color:var(--ink);">
+                                    <span>Ver logros de producto, seguridad y stack</span>
+                                    <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                                </summary>
+                                <ul style="margin:0.75rem 0 0 0;padding:0.75rem 0 0 1.1rem;border-top:1px solid var(--paper-border);font-size:0.84rem;color:var(--ink-muted);display:grid;gap:0.45rem;">
+                                    <li><strong style="color:var(--ink);">Estrategia UX/UI:</strong> Posicionamiento B2B/B2C, portada interactiva Glyph Portal y flujo guiado de reserva en 5 pasos.</li>
+                                    <li><strong style="color:var(--ink);">Operación automatizada ($0):</strong> Vercel + Cal.com + pasarela Wompi + confirmación automática por correo.</li>
+                                    <li><strong style="color:var(--ink);">Blindaje OWASP y Legal:</strong> Cabeceras HTTP, protección anti-abuso y cumplimiento Leyes 1581, 1480 (SIC) y 1123, más banner de cookies con consentimiento previo.</li>
+                                </ul>
+                            </details>
+                        </div>
+
+                        <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;padding-top:1rem;border-top:1px solid var(--paper-border);">
+                            <span style="font-size:0.78rem;color:var(--ink-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">criterio-laboral.vercel.app</span>
+                            <a href="https://criterio-laboral.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-press" style="padding:0.55rem 1.05rem;border-radius:999px;background:var(--night);color:var(--ink-on-night);text-decoration:none;font-size:0.8rem;font-weight:600;white-space:nowrap;">
+                                Abrir Caso ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 4. Halo Match -->
+                    <article class="card-paper gsap-reveal" style="padding:1.75rem;display:flex;flex-direction:column;justify-content:space-between;">
+                        <div>
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:1rem;">
+                                <span class="eyebrow">Analítica de Desempeño &amp; Coach IA</span>
+                                <span style="font-size:0.75rem;font-weight:600;color:#1F6F5B;white-space:nowrap;">● En Producción · $0</span>
+                            </div>
+                            <h3 class="font-display" style="font-size:1.65rem;margin:0 0 0.25rem 0;">Halo Match</h3>
+                            <p style="font-size:0.84rem;font-weight:600;color:var(--pen);margin:0 0 0.9rem 0;">Ecosistema Competitivo (PWA), Bot de Discord &amp; Coaching con IA</p>
+                            <p style="font-size:0.94rem;color:var(--ink-muted);margin:0 0 1.15rem 0;line-height:1.7;">
+                                Lleva principios de People Analytics al entorno competitivo: cruza métricas para equilibrar equipos automáticamente, orquesta torneos en tiempo real con Discord, ofrece análisis táctico con Google Gemini IA y opera con 12 funciones serverless a $0.
+                            </p>
+
+                            <details class="project-details" style="margin-bottom:1.25rem;border:1px solid var(--paper-border);border-radius:12px;padding:0.7rem 0.95rem;background:rgba(243,239,230,0.65);">
+                                <summary style="display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-size:0.84rem;font-weight:600;color:var(--ink);">
+                                    <span>Ver logros de producto, seguridad y stack</span>
+                                    <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                                </summary>
+                                <ul style="margin:0.75rem 0 0 0;padding:0.75rem 0 0 1.1rem;border-top:1px solid var(--paper-border);font-size:0.84rem;color:var(--ink-muted);display:grid;gap:0.45rem;">
+                                    <li><strong style="color:var(--ink);">Arquitectura a $0:</strong> PWA con 12 funciones Vercel Serverless + Firebase Firestore + Three.js y caché inteligente multi-fuente.</li>
+                                    <li><strong style="color:var(--ink);">Identidad y Seguridad:</strong> OAuth 2.0 (Google y Discord) con cookies HttpOnly HMAC, CSP/HSTS, rate limiting, CORS estricto y Ley 1581.</li>
+                                    <li><strong style="color:var(--ink);">IA, Comunidad &amp; Pagos:</strong> Coach IA con Google Gemini, Parcero Bot en Discord, votación anti-trampa con quórum y aportes Wompi.</li>
+                                </ul>
+                            </details>
+                        </div>
+
+                        <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;padding-top:1rem;border-top:1px solid var(--paper-border);">
+                            <span style="font-size:0.78rem;color:var(--ink-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">halomatch.vercel.app</span>
+                            <a href="https://halomatch.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-press" style="padding:0.55rem 1.05rem;border-radius:999px;background:var(--night);color:var(--ink-on-night);text-decoration:none;font-size:0.8rem;font-weight:600;white-space:nowrap;">
+                                Abrir Caso ↗
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOJA 5: EDUCACIÓN, POSGRADOS & QR A LINKEDIN (NOCHE PETRÓLEO) -->
+        <section id="educacion" data-sec="educación" data-tone="night" class="sheet sheet-night">
+            <div class="sheet-inner">
+                <div class="gsap-reveal" style="margin-bottom:2.75rem;">
+                    <span class="eyebrow" style="display:block;margin-bottom:0.55rem;">Formación Académica y Posgrados</span>
+                    <h2 class="font-display" style="font-size:clamp(2.1rem, 4.5vw, 3.3rem);line-height:1.08;margin:0 0 0.75rem 0;">
+                        Educación &amp; Especializaciones
+                    </h2>
+                    <p class="muted-text" style="color:var(--ink-on-night-muted);margin:0;max-width:58ch;">
+                        Base sólida en psicología organizacional, dirección de talento humano e innovación empresarial.
+                    </p>
+                </div>
+
+                <div class="edu-layout">
+                    <!-- Lista editorial de formación -->
+                    <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:1.15rem;">
+                        <div class="card-night gsap-reveal" style="padding:1.35rem 1.5rem;border-color:rgba(232,131,92,0.42);">
+                            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;align-items:baseline;">
+                                <h3 class="font-display" style="font-size:1.35rem;margin:0;">
+                                    <span class="pen-mark" style="padding:0 0.35rem;">
+                                        Esp. en Gerencia de Productividad e Innovación
+                                        <svg class="pen-svg" viewBox="0 0 430 42" preserveAspectRatio="none" aria-hidden="true">
+                                            <path class="pen-stroke" d="M24,7 C135,1 365,2 414,17 C423,25 390,38 215,39 C40,40 8,29 14,17" />
+                                        </svg>
+                                    </span>
+                                </h3>
+                                <span class="eyebrow" style="white-space:nowrap;">Mayo 2025</span>
+                            </div>
+                            <p class="muted-text" style="margin:0.4rem 0 0 0;font-size:0.9rem;color:var(--ink-on-night-muted);">Universidad Autónoma de Occidente · Modelos de innovación corporativa, eficiencia y transformación estratégica.</p>
+                        </div>
+
+                        <div class="card-night gsap-reveal" style="padding:1.35rem 1.5rem;">
+                            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;align-items:baseline;">
+                                <h3 class="font-display" style="font-size:1.3rem;margin:0;">Especialización en Gestión Humana de las Organizaciones</h3>
+                                <span class="eyebrow" style="white-space:nowrap;">Nov 2016</span>
+                            </div>
+                            <p class="muted-text" style="margin:0.4rem 0 0 0;font-size:0.9rem;color:var(--ink-on-night-muted);">Universidad Piloto de Colombia · Dirección estratégica del talento, cultura organizacional y liderazgo (incluye formación como Auditor de RRHH).</p>
+                        </div>
+
+                        <div class="card-night gsap-reveal" style="padding:1.35rem 1.5rem;">
+                            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;align-items:baseline;">
+                                <h3 class="font-display" style="font-size:1.3rem;margin:0;">Profesional en Psicología</h3>
+                                <span class="eyebrow" style="white-space:nowrap;">Nov 2013</span>
+                            </div>
+                            <p class="muted-text" style="margin:0.4rem 0 0 0;font-size:0.9rem;color:var(--ink-on-night-muted);">Universidad Piloto de Colombia · Psicología organizacional, evaluación comportamental, salud mental y gestión del cambio.</p>
+                        </div>
+
+                        <div class="grid-2" style="gap:1rem;">
+                            <div class="card-night gsap-reveal" style="padding:1.2rem 1.35rem;">
+                                <div class="eyebrow" style="margin-bottom:0.35rem;">Nov 2024 · U. de los Andes</div>
+                                <div class="font-display" style="font-size:1.15rem;">Diplomado en Líderes de Alto Desempeño</div>
+                            </div>
+                            <div class="card-night gsap-reveal" style="padding:1.2rem 1.35rem;">
+                                <div class="eyebrow" style="margin-bottom:0.35rem;">Nov 2023 · CESA</div>
+                                <div class="font-display" style="font-size:1.15rem;">Diplomado en Management 3.0</div>
+                            </div>
+                            <div class="card-night gsap-reveal" style="padding:1.2rem 1.35rem;grid-column:1 / -1;">
+                                <div class="eyebrow" style="margin-bottom:0.35rem;">Jun 2020 · Pontificia Universidad Javeriana Cali</div>
+                                <div class="font-display" style="font-size:1.15rem;">Diplomado en Transformación Digital &amp; Cultura Centrada en el Usuario</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta lateral con QR real escaneable hacia LinkedIn -->
+                    <aside class="card-night gsap-reveal" style="padding:1.75rem;text-align:center;">
+                        <span class="eyebrow" style="display:block;margin-bottom:0.5rem;">Conexión Directa</span>
+                        <h3 class="font-display" style="font-size:1.45rem;margin:0 0 0.5rem 0;">Escanea hacia LinkedIn</h3>
+                        <p class="muted-text" style="font-size:0.85rem;color:var(--ink-on-night-muted);margin:0 0 1.25rem 0;">
+                            Útil si proyectas o imprimes este CV en comité o terna directiva.
+                        </p>
+
+                        <div style="display:inline-block;padding:0.9rem;background:#F3EFE6;border-radius:16px;border:2px solid var(--pen-light);">
+                            <svg id="linkedin-qr" width="168" height="168" role="img" aria-label="Código QR al perfil de LinkedIn de Ronald Moreno" style="display:block;"></svg>
+                        </div>
+
+                        <p class="font-hand" style="font-size:1.2rem;color:var(--pen-light);margin:0.85rem 0 1rem 0;overflow-wrap:anywhere;word-break:break-word;">
+                            linkedin.com/in/ronald-fabian-moreno-guzman
+                        </p>
+
+                        <a href="https://linkedin.com/in/ronald-fabian-moreno-guzman" target="_blank" rel="noopener noreferrer" class="btn-press" style="display:inline-flex;align-items:center;justify-content:center;gap:0.45rem;width:100%;padding:0.7rem 1rem;border-radius:999px;background:var(--pen-light);color:#172223;text-decoration:none;font-size:0.85rem;font-weight:700;">
+                            Abrir LinkedIn ↗
+                        </a>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOJA 6: ECOSISTEMA & CAPACIDADES INTERACTIVAS (PAPEL) -->
+        <section id="habilidades" data-sec="ecosistema" data-tone="paper" class="sheet sheet-paper">
+            <div class="sheet-inner">
+                <div class="gsap-reveal" style="margin-bottom:2.5rem;">
+                    <span class="eyebrow" style="display:block;margin-bottom:0.55rem;">Capacidades Técnicas &amp; Estratégicas</span>
+                    <h2 class="font-display" style="font-size:clamp(2.1rem, 4.5vw, 3.3rem);line-height:1.08;margin:0 0 0.75rem 0;">
+                        Ecosistema de Herramientas &amp; Metodologías
+                    </h2>
+                    <p style="color:var(--ink-muted);margin:0;max-width:60ch;">
+                        Haz clic o pasa sobre cualquier ficha para ver cómo la aplico a resultados reales en Talento Humano y operación digital.
+                    </p>
+                </div>
+
+                <!-- Fichas Interactivas estilo Marginalia -->
+                <div class="gsap-reveal" style="margin-bottom:2rem;">
+                    <div id="tool-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0.85rem;">
+                        <button type="button" class="tool-tile is-active" data-note="Modelos predictivos de rotación, tableros ejecutivos y trazabilidad de talento en tiempo real (Alianza Educativa &amp; Colsubsidio).">
+                            <span class="eyebrow" style="display:block;margin-bottom:0.25rem;">Analítica</span>
+                            <strong style="font-size:0.95rem;color:var(--ink);">People Analytics &amp; Power BI</strong>
+                        </button>
+                        <button type="button" class="tool-tile" data-note="Prototipado y lanzamiento de apps reales en producción a $0 (Next.js, Vercel, Cloudflare Workers, Firebase) dirigiendo arquitectura e IA sin ser desarrollador tradicional.">
+                            <span class="eyebrow" style="display:block;margin-bottom:0.25rem;">Producto &amp; IA</span>
+                            <strong style="font-size:0.95rem;color:var(--ink);">Vibe Coding &amp; Gemini IA</strong>
+                        </button>
+                        <button type="button" class="tool-tile" data-note="Integración end-to-end del ciclo de vida del colaborador (atracción, onboarding, desempeño y salida) en Odoo ERP de talento.">
+                            <span class="eyebrow" style="display:block;margin-bottom:0.25rem;">ERP Talento</span>
+                            <strong style="font-size:0.95rem;color:var(--ink);">Odoo ERP &amp; Looker Studio</strong>
+                        </button>
+                        <button type="button" class="tool-tile" data-note="Diseño de experiencias gamificadas (Top 5 Innovación Colsubsidio, 94% NPS) y formación L&amp;D en vivo (BlackStories).">
+                            <span class="eyebrow" style="display:block;margin-bottom:0.25rem;">Cultura EX/CX</span>
+                            <strong style="font-size:0.95rem;color:var(--ink);">Gamificación &amp; Design Thinking</strong>
+                        </button>
+                        <button type="button" class="tool-tile" data-note="Protocolos institucionales de Primeros Auxilios Psicológicos (PAP), Código Dorado y movilizadores digitales de autocuidado como la app 'Kiko'.">
+                            <span class="eyebrow" style="display:block;margin-bottom:0.25rem;">Bienestar</span>
+                            <strong style="font-size:0.95rem;color:var(--ink);">Salud Mental &amp; PAP</strong>
+                        </button>
+                        <button type="button" class="tool-tile" data-note="Assessment Center, diccionarios de competencias y pruebas psicométricas (DISC Tims, 16PF, Nawaiam, CMT) para perfiles directivos y TI.">
+                            <span class="eyebrow" style="display:block;margin-bottom:0.25rem;">Evaluación</span>
+                            <strong style="font-size:0.95rem;color:var(--ink);">Assessment &amp; Psicometría</strong>
+                        </button>
+                        <button type="button" class="tool-tile" data-note="Liderazgo ágil y mejora continua de procesos con Scrum Fundamentals, Management 3.0 y Six Sigma Yellow Belt.">
+                            <span class="eyebrow" style="display:block;margin-bottom:0.25rem;">Agilidad</span>
+                            <strong style="font-size:0.95rem;color:var(--ink);">Management 3.0 &amp; Scrum</strong>
+                        </button>
+                        <button type="button" class="tool-tile" data-note="Implementación práctica de seguridad web a $0 (OWASP, CSP, HSTS, OAuth2) y cumplimiento normativo colombiano (Leyes 1581, 1480 y pasarelas Wompi/Bre-B).">
+                            <span class="eyebrow" style="display:block;margin-bottom:0.25rem;">Gobernanza $0</span>
+                            <strong style="font-size:0.95rem;color:var(--ink);">Seguridad OWASP &amp; Ley 1581</strong>
+                        </button>
+                    </div>
+
+                    <div style="margin-top:1.15rem;padding:1rem 1.35rem;border-radius:14px;background:rgba(200,90,50,0.08);border:1px dashed rgba(200,90,50,0.42);display:flex;align-items:baseline;gap:0.75rem;flex-wrap:wrap;">
+                        <span class="font-hand" style="font-size:1.35rem;color:var(--pen);font-weight:700;white-space:nowrap;">Nota de aplicación →</span>
+                        <p id="tool-note" style="margin:0;font-size:0.94rem;color:var(--ink);font-weight:500;">
+                            Modelos predictivos de rotación, tableros ejecutivos y trazabilidad de talento en tiempo real (Alianza Educativa &amp; Colsubsidio).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 3 Pilares resumidos -->
+                <div class="grid-3 gsap-reveal">
+                    <div class="card-paper" style="padding:1.35rem;">
+                        <div class="eyebrow" style="margin-bottom:0.4rem;">01 · Talento &amp; Estrategia</div>
+                        <p style="margin:0;font-size:0.88rem;color:var(--ink-muted);">HRBP, atracción por competencias, Employee &amp; Candidate Experience (EX/CX), planes de retención y cultura organizacional.</p>
+                    </div>
+                    <div class="card-paper" style="padding:1.35rem;">
+                        <div class="eyebrow" style="margin-bottom:0.4rem;">02 · Datos &amp; Automatización</div>
+                        <p style="margin:0;font-size:0.88rem;color:var(--ink-muted);">Power BI, Looker Studio, Odoo ERP, modelos predictivos de rotación, Power Automate y analítica de usabilidad.</p>
+                    </div>
+                    <div class="card-paper" style="padding:1.35rem;">
+                        <div class="eyebrow" style="margin-bottom:0.4rem;">03 · Vibe Coding &amp; Cloud $0</div>
+                        <p style="margin:0;font-size:0.88rem;color:var(--ink-muted);">Next.js, Vercel, Cloudflare Workers, Firebase, Google Gemini IA, PWA, Wompi/Bre-B, Cal.com y blindaje OWASP / Habeas Data.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOJA 7: CIERRE, CARTA BREVE & CONTACTO (NOCHE PETRÓLEO) -->
+        <section id="contacto" data-sec="contacto" data-tone="night" class="sheet sheet-night" style="padding-bottom:3rem;">
+            <div class="sheet-inner">
+                <div class="grid-2 gsap-reveal" style="align-items:center;margin-bottom:3.5rem;">
+                    <div>
+                        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.25rem;">
+                            <div class="portrait-frame" style="width:68px;height:68px;border-radius:999px;border-color:var(--pen-light);flex-shrink:0;">
+                                <img src="ronaldm.jpg" alt="Ronald Fabián Moreno Guzmán" onerror="this.onerror=null;this.style.display='none';">
+                            </div>
+                            <div>
+                                <span class="eyebrow" style="display:block;">Hablemos</span>
+                                <h2 class="font-display" style="font-size:clamp(2rem, 4vw, 3rem);line-height:1.08;margin:0;">¿Conversamos?</h2>
+                            </div>
+                        </div>
+
+                        <p class="muted-text" style="color:var(--ink-on-night-muted);font-size:1rem;line-height:1.75;margin:0 0 1.5rem 0;max-width:48ch;">
+                            Si buscas un líder de Talento Humano que una sensibilidad humana, rigor en datos y la capacidad real de construir soluciones digitales con IA sin inflar presupuestos, me encantará conversar.
+                        </p>
+
+                        <!-- Correo con copia en 1 clic -->
+                        <div class="no-print" style="display:flex;flex-wrap:wrap;gap:0.65rem;margin-bottom:1rem;">
+                            <button id="copy-email-btn" type="button" class="btn-press" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.75rem 1.25rem;border-radius:999px;background:var(--pen-light);color:#172223;border:none;font-size:0.86rem;font-weight:700;cursor:pointer;">
+                                <span id="copy-email-label">Copiar correo: ronaldf18@hotmail.com</span>
+                            </button>
+                            <a href="mailto:ronaldf18@hotmail.com" class="btn-press" style="display:inline-flex;align-items:center;padding:0.75rem 1.2rem;border-radius:999px;background:rgba(243,239,230,0.08);border:1px solid var(--night-border);color:var(--ink-on-night);text-decoration:none;font-size:0.86rem;font-weight:600;">
+                                Enviar Email
+                            </a>
+                        </div>
+
+                        <div class="no-print" style="display:flex;flex-wrap:wrap;gap:0.65rem;">
+                            <a href="https://wa.me/573105643224" target="_blank" rel="noopener noreferrer" class="btn-press" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.65rem 1.15rem;border-radius:999px;background:rgba(37,211,102,0.14);border:1px solid rgba(37,211,102,0.35);color:#A7F3D0;text-decoration:none;font-size:0.84rem;font-weight:600;">
+                                WhatsApp (+57 310 564 3224) ↗
+                            </a>
+                            <a href="https://linkedin.com/in/ronald-fabian-moreno-guzman" target="_blank" rel="noopener noreferrer" class="btn-press" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.65rem 1.15rem;border-radius:999px;background:rgba(243,239,230,0.08);border:1px solid var(--night-border);color:var(--ink-on-night);text-decoration:none;font-size:0.84rem;font-weight:600;">
+                                LinkedIn ↗
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Carta breve de cierre con firma -->
+                    <div class="card-night" style="padding:1.85rem;">
+                        <p class="font-hand" style="font-size:1.55rem;line-height:1.45;margin:0 0 1rem 0;color:var(--ink-on-night);">
+                            Gracias por llegar hasta aquí; eso ya dice mucho de tu interés por el talento con propósito.
+                        </p>
+                        <p class="font-hand" style="font-size:1.45rem;line-height:1.45;margin:0 0 1.4rem 0;color:var(--ink-on-night-muted);">
+                            Creo en organizaciones donde la tecnología libera tiempo humano en lugar de enfriar la cultura. Si están construyendo ese camino, conversemos.
+                        </p>
+                        <div style="display:inline-block;">
+                            <span class="font-hand" style="font-size:2rem;color:var(--pen-light);display:block;line-height:1;">Ronald Moreno</span>
+                            <svg viewBox="0 0 210 14" width="180" height="12" aria-hidden="true" style="display:block;margin-top:0.2rem;">
+                                <path class="pen-stroke" d="M3,9 C58,4 140,10 205,4" />
+                            </svg>
                         </div>
                     </div>
                 </div>
 
+                <!-- Pie de página editorial -->
+                <footer style="padding-top:1.75rem;border-top:1px solid var(--night-border);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;font-size:0.82rem;color:var(--ink-on-night-muted);">
+                    <span>&copy; 2026 Ronald Fabián Moreno Guzmán · Todos los derechos reservados</span>
+                    <span>Curriculum Vitae Ejecutivo</span>
+                    <button id="back-top-btn" type="button" class="btn-press no-print" style="background:none;border:1px solid var(--night-border);color:var(--ink-on-night);border-radius:999px;padding:0.4rem 0.95rem;font-size:0.8rem;cursor:pointer;">
+                        Volver arriba ↑
+                    </button>
+                </footer>
             </div>
         </section>
-
-        <!-- Experiencia Section -->
-        <section id="experiencia" class="w-full pt-10">
-            <div class="mb-12 reveal">
-                <span class="text-xs font-semibold uppercase tracking-widest text-purple-400 block mb-2">Trayectoria de Impacto</span>
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Experiencia Profesional</h2>
-                <p class="text-zinc-400 text-sm sm:text-base">Liderazgo estratégico en Talento Humano, Desarrollo Organizacional, People Analytics y Transformación Digital.</p>
-            </div>
-
-            <div class="relative border-l border-zinc-800 ml-3 md:ml-4 flex flex-col gap-12">
-                <!-- Item 1: Alianza Educativa -->
-                <div class="relative pl-6 md:pl-10 reveal">
-                    <div class="timeline-dot bg-purple-500 border-[#030303]"></div>
-                    <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10">
-                        <span class="text-xs font-semibold tracking-wider uppercase text-purple-400 mb-2 block">Feb 2026 - Actualmente</span>
-                        <h3 class="text-xl sm:text-2xl font-bold text-white mb-1">Coordinador de Talento Humano</h3>
-                        <h4 class="text-sm sm:text-md text-zinc-300 mb-4 font-medium">Alianza Educativa • Bogotá D.C.</h4>
-                        <ul class="text-zinc-400 leading-relaxed text-sm sm:text-base font-light space-y-2.5 list-disc list-inside">
-                            <li><strong class="text-zinc-200 font-medium">People Analytics y Apps Web Predictivas de Rotación:</strong> Diseño e implemento la estrategia de People Analytics (en alianza con la Universidad de los Andes) mediante dashboards ejecutivos y aplicaciones web para predecir la rotación de colaboradores, activando estrategias focalizadas de retención y atracción con anticipación.</li>
-                            <li><strong class="text-zinc-200 font-medium">Desarrollo de App Web 'Kiko' y Automatización de Bienestar:</strong> Desarrollé e implementé la aplicación web corporativa del proyecto 'Kiko' como movilizador digital de bienestar con pautas de autocuidado (<em>'Cuidando a los Cuidadores'</em>), vinculada automáticamente al chat de los trabajadores e integrada con analítica para medir usabilidad, adopción e impacto.</li>
-                            <li><strong class="text-zinc-200 font-medium">Protocolo de Salud Mental (PAP y Código Dorado):</strong> Diseñé, desarrollé e implementé el protocolo institucional de salud mental, estructurando la ruta de Primeros Auxilios Psicológicos (PAP) y el Código Dorado para la contención y atención oportuna de casos sensibles.</li>
-                            <li><strong class="text-zinc-200 font-medium">Transformación de Selección y Ciclo de Vida (EX):</strong> Evolución del modelo de atracción y selección por competencias, talent intelligence y optimización del funnel. Rediseño del journey de Employee Experience (onboarding, desarrollo, gestión del desempeño y salida) e integración de <strong class="text-zinc-200 font-medium">Odoo como ERP de talento</strong> con trazabilidad end-to-end en tiempo real.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Item 2: Kuepa -->
-                <div class="relative pl-6 md:pl-10 reveal">
-                    <div class="timeline-dot bg-blue-500 border-[#030303]"></div>
-                    <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10">
-                        <span class="text-xs font-semibold tracking-wider uppercase text-blue-400 mb-2 block">Nov 2025 - Ene 2026</span>
-                        <h3 class="text-xl sm:text-2xl font-bold text-white mb-1">Gestor Empresarial / Gestor de Empleabilidad (OPS)</h3>
-                        <h4 class="text-sm sm:text-md text-zinc-300 mb-4 font-medium">Socios Talento Capital – Kuepa Edutech • Bogotá D.C.</h4>
-                        <ul class="text-zinc-400 leading-relaxed text-sm sm:text-base font-light space-y-2.5 list-disc list-inside">
-                            <li><strong class="text-zinc-200 font-medium">Analítica y Gestión de Bases de Datos Masivas:</strong> Gestioné bases de datos de talento (+14.000 registros), optimizando procesos de segmentación, depuración, activación y diseño de dashboards para toma de decisiones.</li>
-                            <li><strong class="text-zinc-200 font-medium">Relacionamiento Corporativo B2B y Engagement:</strong> Desarrollé y ejecuté estrategias de prospección y alianzas empresariales (B2B) para vinculación de talento, incrementando la participación y conversión del programa.</li>
-                            <li><strong class="text-zinc-200 font-medium">Intermediación y Matching Laboral:</strong> Coordiné el levantamiento, validación y publicación de vacantes e implementé procesos de matching que optimizaron los tiempos de colocación.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Item 3: Colsubsidio Jefe -->
-                <div class="relative pl-6 md:pl-10 reveal">
-                    <div class="timeline-dot bg-pink-500 border-[#030303]"></div>
-                    <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10">
-                        <span class="text-xs font-semibold tracking-wider uppercase text-pink-400 mb-2 block">Sep 2019 - Oct 2025 (6 años 2 meses)</span>
-                        <h3 class="text-xl sm:text-2xl font-bold text-white mb-1">Jefe de Centro de Empleo y Talento</h3>
-                        <h4 class="text-sm sm:text-md text-zinc-300 mb-4 font-medium">Colsubsidio • Bogotá D.C.</h4>
-                        <ul class="text-zinc-400 leading-relaxed text-sm sm:text-base font-light space-y-2.5 list-disc list-inside">
-                            <li><strong class="text-zinc-200 font-medium">Liderazgo Integral y Resultados de Alto Impacto:</strong> Dirigí equipos de alto desempeño, operación, infraestructura y alianzas empresariales, logrando +6.000 atenciones y <strong class="text-zinc-200 font-medium">3.250 colocaciones efectivas con NPS del 94% e Índice de Satisfacción (IS) del 96%</strong>.</li>
-                            <li><strong class="text-zinc-200 font-medium">Innovación y Gamificación (Top 5 Colsubsidio):</strong> Lideré el diseño y ejecución del modelo de orientación laboral grupal gamificado, reconocido entre los 5 proyectos más innovadores de Colsubsidio en 2023 (+20.000 personas atendidas anualmente con NPS 94%).</li>
-                            <li><strong class="text-zinc-200 font-medium">Formación Mediada por Inteligencia Artificial:</strong> Diseñé e implementé un programa de aprendizaje de inglés mediado por IA con laboratorios conversacionales, simulaciones de selección (Assessment Center, Role Play, Elevator Pitch) y mentoría gamificada (+800 pruebas diagnósticas y 300 horas de entrenamiento).</li>
-                            <li><strong class="text-zinc-200 font-medium">Desarrollo de Capacidades y Transformación Omnicanal:</strong> Capacité orientadores en Design Thinking, gamificación y tendencias del WEF 2025. Rediseñé el canal de atención virtual (UX/pruebas de usabilidad), optimizando la atención de +10.000 usuarios anuales.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Item 4: Colsubsidio Orientador -->
-                <div class="relative pl-6 md:pl-10 reveal">
-                    <div class="timeline-dot bg-zinc-400 border-[#030303]"></div>
-                    <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10">
-                        <span class="text-xs font-semibold tracking-wider uppercase text-zinc-400 mb-2 block">Sep 2016 - Sep 2019 (3 años)</span>
-                        <h3 class="text-xl sm:text-2xl font-bold text-white mb-1">Orientador e Intermediador Laboral</h3>
-                        <h4 class="text-sm sm:text-md text-zinc-300 mb-4 font-medium">Colsubsidio • Bogotá D.C.</h4>
-                        <ul class="text-zinc-400 leading-relaxed text-sm sm:text-base font-light space-y-2 list-disc list-inside">
-                            <li><strong class="text-zinc-200 font-medium">Diagnóstico y Desarrollo de Competencias:</strong> Estrategias de formación y evaluación bajo Assessment Center, clínicas de ventas y pruebas psicométricas (DISC, Nawaiam Performance 4Beyond).</li>
-                            <li><strong class="text-zinc-200 font-medium">Business Intelligence:</strong> Gestión de tableros e indicadores en Power BI y Data Studio; implementación del Bono de Impacto por Emergencia (BIE) y Plan de Desarrollo Integral (PDI).</li>
-                            <li><strong class="text-zinc-200 font-medium">Transformación Digital, QA y UX:</strong> Analista QA y Conversión Web enfocado en UX. Certificado como Movilizador de Innovación y miembro del Semillero de Transformación Digital (Scrum, UX/UI, Analítica).</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Item 5: Epsifarma -->
-                <div class="relative pl-6 md:pl-10 reveal">
-                    <div class="timeline-dot bg-zinc-500 border-[#030303]"></div>
-                    <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10">
-                        <span class="text-xs font-semibold tracking-wider uppercase text-zinc-400 mb-2 block">Sep 2015 - Jun 2016</span>
-                        <h3 class="text-xl sm:text-2xl font-bold text-white mb-1">Profesional de Selección</h3>
-                        <h4 class="text-sm sm:text-md text-zinc-300 mb-4 font-medium">Cooperativa Epsifarma – Cepain IPS</h4>
-                        <p class="text-zinc-400 leading-relaxed text-sm sm:text-base font-light">
-                            Gestión integral de procesos de evaluación y selección por competencias para niveles estratégicos, tácticos y de soporte a nivel nacional en el sector salud y farmacéutico. Diseño de Assessment Centers, estudios de caso, psicometría (DISC, DISC Tims, 16 PF, CMT) y optimización del Candidate Experience (CX) cumpliendo SLAs e indicadores de cobertura.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Item 6: HeOn -->
-                <div class="relative pl-6 md:pl-10 reveal">
-                    <div class="timeline-dot bg-zinc-600 border-[#030303]"></div>
-                    <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10">
-                        <span class="text-xs font-semibold tracking-wider uppercase text-zinc-400 mb-2 block">Jun 2014 - Sep 2015</span>
-                        <h3 class="text-xl sm:text-2xl font-bold text-white mb-1">Profesional de Selección IT & Salud</h3>
-                        <h4 class="text-sm sm:text-md text-zinc-300 mb-4 font-medium">Heon Health Online – IAC Gestión Administrativa</h4>
-                        <p class="text-zinc-400 leading-relaxed text-sm sm:text-base font-light">
-                            Atracción y selección de perfiles IT (Java, C#, C++, PHP, JavaScript, .NET, AngularJS, SQL/Oracle/PostgreSQL, Data Warehouse, Arquitectos de Desarrollo e ITIL) y perfiles clínicos para cuentas estratégicas. Implementación de Assessment Centers y certificación en diagnóstico comportamental DISC Tims.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Item 7: ETIB & Masivo Capital -->
-                <div class="relative pl-6 md:pl-10 reveal">
-                    <div class="timeline-dot bg-zinc-700 border-[#030303]"></div>
-                    <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10">
-                        <span class="text-xs font-semibold tracking-wider uppercase text-zinc-400 mb-2 block">Dic 2012 - Abr 2014</span>
-                        <h3 class="text-xl sm:text-2xl font-bold text-white mb-1">Psicólogo de Selección & Capacitador Avalado</h3>
-                        <h4 class="text-sm sm:text-md text-zinc-300 mb-4 font-medium">ETIB S.A.S. & Masivo Capital S.A.S. (Sistema TransMilenio)</h4>
-                        <p class="text-zinc-400 leading-relaxed text-sm sm:text-base font-light">
-                            Selección de cargos directivos, tácticos y masivos operativos. Diseño de diccionarios por competencias, manejo de indicadores en ERP JD Edwards y <strong class="text-zinc-200 font-medium">Capacitador Avalado por TransMilenio</strong> en relaciones humanas.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Educacion Section -->
-        <section id="educacion" class="w-full pt-10">
-            <div class="mb-12 reveal">
-                <span class="text-xs font-semibold uppercase tracking-widest text-purple-400 block mb-2">Formación Académica y Posgrados</span>
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Educación & Especializaciones</h2>
-                <p class="text-zinc-400 text-sm sm:text-base">Formación ejecutiva en innovación, talento humano, liderazgo y transformación digital.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-                <!-- Formacion 1 -->
-                <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 reveal flex flex-col h-full">
-                    <div class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-6">
-                        <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 14l9-5-9-5-9 5 9 5z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path></svg>
-                    </div>
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-1">Especialización en Gerencia de Productividad e Innovación</h3>
-                    <p class="text-sm font-medium text-purple-300 mb-4">Universidad Autónoma de Occidente • Mayo 2025</p>
-                    <p class="text-sm text-zinc-400 font-light leading-relaxed mt-auto">Diseño de modelos de innovación corporativa, eficiencia operativa y transformación estratégica de negocios.</p>
-                </div>
-
-                <!-- Formacion 2 -->
-                <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 reveal flex flex-col h-full">
-                    <div class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-6">
-                        <svg class="w-6 h-6 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
-                    </div>
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-1">Especialización en Gestión Humana de las Organizaciones</h3>
-                    <p class="text-sm font-medium text-yellow-300 mb-4">Universidad Piloto de Colombia • Noviembre 2016</p>
-                    <p class="text-sm text-zinc-400 font-light leading-relaxed mt-auto">Dirección estratégica del talento humano, desarrollo organizacional, cultura y liderazgo.</p>
-                </div>
-
-                <!-- Formacion 3 -->
-                <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 reveal flex flex-col h-full">
-                    <div class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-6">
-                        <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
-                    </div>
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-1">Profesional en Psicología</h3>
-                    <p class="text-sm font-medium text-cyan-300 mb-4">Universidad Piloto de Colombia • Noviembre 2013</p>
-                    <p class="text-sm text-zinc-400 font-light leading-relaxed mt-auto">Formación integral en psicología organizacional, evaluación comportamental, salud mental y gestión del cambio.</p>
-                </div>
-
-                <!-- Formacion 4 -->
-                <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 reveal flex flex-col h-full">
-                    <div class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-6">
-                        <svg class="w-6 h-6 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
-                    </div>
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-1">Diplomado en Líderes de Alto Desempeño</h3>
-                    <p class="text-sm font-medium text-pink-300 mb-4">Universidad de los Andes • Noviembre 2024</p>
-                    <p class="text-sm text-zinc-400 font-light leading-relaxed mt-auto">Fortalecimiento directivo, toma de decisiones estratégicas y liderazgo de equipos de alto rendimiento.</p>
-                </div>
-
-                <!-- Formacion 5 -->
-                <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 reveal flex flex-col h-full">
-                    <div class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-6">
-                        <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
-                    </div>
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-1">Diplomado en Management 3.0</h3>
-                    <p class="text-sm font-medium text-blue-300 mb-4">CESA • Noviembre 2023</p>
-                    <p class="text-sm text-zinc-400 font-light leading-relaxed mt-auto">Liderazgo ágil, empoderamiento de equipos, cultura de innovación y gestión moderna de personas.</p>
-                </div>
-
-                <!-- Formacion 6 -->
-                <div class="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 reveal flex flex-col h-full">
-                    <div class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center mb-6">
-                        <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
-                    </div>
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-1">Diplomado en Transformación Digital</h3>
-                    <p class="text-sm font-medium text-indigo-300 mb-4">Pontificia Universidad Javeriana Cali • Junio 2020</p>
-                    <p class="text-sm text-zinc-400 font-light leading-relaxed mt-auto">Adopción de tecnologías exponenciales, automatización de procesos y cultura digital centrada en el usuario.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Habilidades & Ecosistema Tecnológico Section -->
-        <section id="habilidades" class="w-full pt-10">
-            <div class="mb-8 sm:mb-12 reveal">
-                <span class="text-xs font-semibold uppercase tracking-widest text-purple-400 block mb-2">Capacidades Técnicas & Estratégicas</span>
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Ecosistema Tecnológico, Analítica & Certificaciones</h2>
-                <p class="text-zinc-400 text-sm sm:text-base">Integración de herramientas digitales, ciencia de datos para RRHH y metodologías ágiles.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 reveal">
-                <!-- Pilar 1 -->
-                <div class="glass-card rounded-2xl p-6">
-                    <h3 class="text-base font-bold text-purple-300 mb-3">Desarrollo Digital, IA &amp; Arquitectura $0</h3>
-                    <p class="text-xs sm:text-sm text-zinc-400 font-light leading-relaxed">
-                        Aplicaciones web con Next.js, TypeScript y Tailwind CSS; despliegue en Cloudflare Workers y Vercel Serverless ($0); Firebase Realtime DB y Firestore; PWA offline; OAuth 2.0, Google Gemini IA, pasarelas Wompi / Bre-B, Cal.com y seguridad web (OWASP, CSP, HSTS, Leyes 1581 y 1480).
-                    </p>
-                </div>
-                <!-- Pilar 2 -->
-                <div class="glass-card rounded-2xl p-6">
-                    <h3 class="text-base font-bold text-blue-300 mb-3">People Analytics &amp; ERP</h3>
-                    <p class="text-xs sm:text-sm text-zinc-400 font-light leading-relaxed">
-                        Diseño de Dashboards Ejecutivos, Modelos Web Predictivos de Rotación, Analítica de Usabilidad, Power BI, Google Looker Studio, Google Analytics, Excel Avanzado y ERP Odoo (Módulo Talento).
-                    </p>
-                </div>
-                <!-- Pilar 3 -->
-                <div class="glass-card rounded-2xl p-6">
-                    <h3 class="text-base font-bold text-pink-300 mb-3">Metodologías &amp; Salud Organizacional</h3>
-                    <p class="text-xs sm:text-sm text-zinc-400 font-light leading-relaxed">
-                        Design Thinking, Scrum Fundamentals, Six Sigma Yellow Belt, Innovation Management, Management 3.0, Gamificación Aplicada, UX/UI, Protocolos de Salud Mental (PAP y Código Dorado), Assessment Center y Psicometría (DISC Tims, 16PF, Nawaiam, CMT).
-                    </p>
-                </div>
-            </div>
-
-            <div class="flex flex-wrap gap-2 sm:gap-3 reveal">
-                <span class="px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-xs sm:text-sm font-medium text-zinc-300 hover:bg-white/10 hover:border-purple-500/50 transition-all cursor-default">HR Business Partner (HRBP)</span>
-                <span class="px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-xs sm:text-sm font-medium text-zinc-300 hover:bg-white/10 hover:border-purple-500/50 transition-all cursor-default">People Analytics &amp; Power BI</span>
-                <span class="px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-xs sm:text-sm font-medium text-zinc-300 hover:bg-white/10 hover:border-purple-500/50 transition-all cursor-default">Employee &amp; Candidate Experience (EX/CX)</span>
-                <span class="px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-xs sm:text-sm font-medium text-zinc-300 hover:bg-white/10 hover:border-purple-500/50 transition-all cursor-default">Next.js • TypeScript • Cloudflare Workers</span>
-                <span class="px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-xs sm:text-sm font-medium text-zinc-300 hover:bg-white/10 hover:border-purple-500/50 transition-all cursor-default">Vercel Serverless • Firebase • PWA</span>
-                <span class="px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-xs sm:text-sm font-medium text-zinc-300 hover:bg-white/10 hover:border-purple-500/50 transition-all cursor-default">Google Gemini IA &amp; OAuth 2.0</span>
-                <span class="px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-xs sm:text-sm font-medium text-zinc-300 hover:bg-white/10 hover:border-purple-500/50 transition-all cursor-default">Wompi • Bre-B • Seguridad OWASP</span>
-                <span class="px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-xs sm:text-sm font-medium text-zinc-300 hover:bg-white/10 hover:border-purple-500/50 transition-all cursor-default">Modelos Predictivos de Rotación</span>
-                <span class="px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-xs sm:text-sm font-medium text-zinc-300 hover:bg-white/10 hover:border-purple-500/50 transition-all cursor-default">Odoo ERP Talento</span>
-                <span class="px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-xs sm:text-sm font-medium text-zinc-300 hover:bg-white/10 hover:border-purple-500/50 transition-all cursor-default">Protocolo Salud Mental (PAP &amp; Código Dorado)</span>
-                <span class="px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-xs sm:text-sm font-medium text-zinc-300 hover:bg-white/10 hover:border-purple-500/50 transition-all cursor-default">Design Thinking &amp; Gamificación</span>
-                <span class="px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-xs sm:text-sm font-medium text-zinc-300 hover:bg-white/10 hover:border-purple-500/50 transition-all cursor-default">Management 3.0 &amp; Scrum</span>
-            </div>
-        </section>
-        
-        <!-- Contacto Section -->
-        <section id="contacto" class="w-full pt-10 pb-10 reveal">
-            <div class="glass-card rounded-3xl sm:rounded-[2.5rem] p-8 sm:p-16 text-center relative overflow-hidden flex flex-col items-center">
-                <div class="absolute inset-0 bg-gradient-to-b from-purple-900/10 to-transparent pointer-events-none"></div>
-                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 sm:mb-6 relative z-10 tracking-tight">¿Listo para innovar en tu talento?</h2>
-                <p class="text-zinc-400 mb-8 sm:mb-10 max-w-xl mx-auto relative z-10 font-light text-sm sm:text-lg">
-                    Lideremos juntos la transformación digital y cultural de tu organización, potenciando la experiencia humana con estrategias data-driven.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4 relative z-10 w-full sm:w-auto">
-                    <a href="https://wa.me/573105643224" target="_blank" rel="noopener noreferrer" class="btn-press w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-[#25D366] text-white font-semibold hover:scale-105 transition-transform shadow-[0_0_30px_rgba(37,211,102,0.3)]">
-                        WhatsApp
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 3.825 0 6.938 3.112 6.938 6.937 0 3.825-3.113 6.938-6.938 6.938z"/></svg>
-                    </a>
-                    <a href="mailto:ronaldf18@hotmail.com" class="btn-press w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-white text-black font-semibold hover:scale-105 transition-transform shadow-[0_0_30px_rgba(255,255,255,0.2)]">
-                        Enviar Email
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                    </a>
-                </div>
-            </div>
-        </section>
-
     </main>
 
-    <footer class="w-full border-t border-white/5 py-8 text-center text-zinc-600 text-xs sm:text-sm mt-auto z-10 bg-[#030303]/80 backdrop-blur-md">
-        <p>&copy; 2026 Ronald Fabián Moreno Guzmán. Todos los derechos reservados.</p>
-        <p class="mt-2 opacity-70">Inspirado en ecosistemas modernos • Diseñado para la excelencia</p>
-    </footer>
+    <!-- GSAP + ScrollTrigger (CDN oficial) -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
 
-    <!-- Scripts for Interactivity -->
     <script>
-        // Mobile Menu Toggle Logic
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const mobileLinks = document.querySelectorAll('.mobile-link');
-
-        function toggleMenu() {
-            mobileMenu.classList.toggle('menu-open');
-            const isOpen = mobileMenu.classList.contains('menu-open');
-            mobileMenuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-            // Toggle hamburger icon to 'X'
-            const svg = mobileMenuBtn.querySelector('svg');
-            if(isOpen) {
-                svg.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>';
-            } else {
-                svg.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>';
-            }
-        }
-
-        mobileMenuBtn.addEventListener('click', toggleMenu);
-        mobileLinks.forEach(link => link.addEventListener('click', toggleMenu));
-
-        // 1. Scroll Reveal Logic (Intersection Observer)
-        const revealElements = document.querySelectorAll('.reveal');
-        
-        const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                    // Optional: Unobserve after revealing
-                    // revealObserver.unobserve(entry.target); 
+        document.addEventListener('DOMContentLoaded', function () {
+            /* ---------------------------------------------------------
+               1. Generador QR SVG real (byte-mode nivel M) -> LinkedIn
+            --------------------------------------------------------- */
+            (function renderLinkedInQR() {
+                var svg = document.getElementById('linkedin-qr');
+                if (!svg) return;
+                var QR_EXP = [], QR_LOG = [];
+                (function () {
+                    var x = 1;
+                    for (var i = 0; i < 255; i++) {
+                        QR_EXP[i] = x; QR_LOG[x] = i;
+                        x <<= 1; if (x & 256) x ^= 0x11d;
+                    }
+                    for (var j = 255; j < 512; j++) QR_EXP[j] = QR_EXP[j - 255];
+                })();
+                function gfMul(a, b) { return a && b ? QR_EXP[QR_LOG[a] + QR_LOG[b]] : 0; }
+                function rsRem(data, n) {
+                    var gen = [1];
+                    for (var i = 0; i < n; i++) {
+                        var next = new Array(gen.length + 1).fill(0);
+                        for (var j = 0; j < gen.length; j++) {
+                            next[j] ^= gen[j];
+                            next[j + 1] ^= gfMul(gen[j], QR_EXP[i]);
+                        }
+                        gen = next;
+                    }
+                    var res = new Array(n).fill(0);
+                    for (var k = 0; k < data.length; k++) {
+                        var f = data[k] ^ res[0];
+                        res.shift(); res.push(0);
+                        for (var m = 0; m < n; m++) res[m] ^= gfMul(gen[m + 1], f);
+                    }
+                    return res;
                 }
-            });
-        }, {
-            threshold: 0.1,
-            rootMargin: "0px 0px -50px 0px"
-        });
-
-        revealElements.forEach(el => revealObserver.observe(el));
-
-        // 2. Interactive Particles Network Logic
-        const canvas = document.getElementById('particle-canvas');
-        const ctx = canvas.getContext('2d');
-        
-        let width, height;
-        let particles = [];
-        
-        // Mouse interaction object
-        let mouse = {
-            x: null,
-            y: null,
-            radius: 150
-        };
-
-        window.addEventListener('mousemove', function(event) {
-            mouse.x = event.x;
-            mouse.y = event.y;
-        });
-
-        window.addEventListener('mouseout', function() {
-            mouse.x = null;
-            mouse.y = null;
-        });
-
-        // Resize Canvas
-        function resize() {
-            width = canvas.width = window.innerWidth;
-            height = canvas.height = window.innerHeight;
-            init(); // Reinitialize particles on resize
-        }
-        window.addEventListener('resize', resize);
-
-        // Particle Class
-        class Particle {
-            constructor(x, y, dx, dy, size) {
-                this.x = x;
-                this.y = y;
-                this.dx = dx;
-                this.dy = dy;
-                this.size = size;
-                this.baseX = this.x;
-                this.baseY = this.y;
-                this.density = (Math.random() * 40) + 1;
-            }
-
-            draw() {
-                // Apple/Tesla style soft glowing orbs instead of hard dots
-                let gradient = ctx.createRadialGradient(this.x, this.y, 0, this.x, this.y, this.size);
-                gradient.addColorStop(0, 'rgba(255, 255, 255, 0.4)');
-                gradient.addColorStop(1, 'rgba(255, 255, 255, 0)');
-                
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2, false);
-                ctx.fillStyle = gradient;
-                ctx.fill();
-            }
-
-            update() {
-                // Bounce off edges softly
-                if (this.x + this.size > width || this.x - this.size < 0) this.dx = -this.dx;
-                if (this.y + this.size > height || this.y - this.size < 0) this.dy = -this.dy;
-
-                // Mouse interactivity (parallax pushing)
-                let dx = mouse.x - this.x;
-                let dy = mouse.y - this.y;
-                let distance = Math.sqrt(dx * dx + dy * dy);
-                let forceDirectionX = dx / distance;
-                let forceDirectionY = dy / distance;
-                
-                const maxDistance = mouse.radius;
-                let force = (maxDistance - distance) / maxDistance;
-                
-                if (force < 0) force = 0;
-                
-                // Softer physics
-                let directionX = (forceDirectionX * force * this.density) * 0.4;
-                let directionY = (forceDirectionY * force * this.density) * 0.4;
-
-                if (distance < mouse.radius) {
-                    this.x -= directionX;
-                    this.y -= directionY;
-                } else {
-                    // Extremely slow ambient movement
-                    this.x += this.dx * 0.2;
-                    this.y += this.dy * 0.2;
+                function utf8(s) {
+                    var out = [];
+                    for (var i = 0; i < s.length; i++) out.push(s.charCodeAt(i) & 0xff);
+                    return out;
                 }
-
-                this.draw();
-            }
-        }
-
-        // Initialize particles
-        function init() {
-            particles = [];
-            // More particles for the constellation effect
-            let numberOfParticles = (canvas.height * canvas.width) / 9000;
-            
-            // Limit max particles
-            if (numberOfParticles > 120) numberOfParticles = 120;
-
-            for (let i = 0; i < numberOfParticles; i++) {
-                // Smaller size for crisp nodes
-                let size = (Math.random() * 2) + 0.5;
-                let x = (Math.random() * ((innerWidth - size * 2) - (size * 2)) + size * 2);
-                let y = (Math.random() * ((innerHeight - size * 2) - (size * 2)) + size * 2);
-                let dx = (Math.random() - 0.5) * 0.8; // Slightly faster
-                let dy = (Math.random() - 0.5) * 0.8;
-                particles.push(new Particle(x, y, dx, dy, size));
-            }
-        }
-
-        // Animation Loop with Constellation Connections
-        function animate() {
-            requestAnimationFrame(animate);
-            ctx.clearRect(0, 0, innerWidth, innerHeight);
-
-            for (let i = 0; i < particles.length; i++) {
-                particles[i].update();
-            }
-
-            // Draw connecting lines
-            connectParticles();
-        }
-
-        // Function to draw lines between close particles
-        function connectParticles() {
-            let opacityValue = 1;
-            for (let a = 0; a < particles.length; a++) {
-                for (let b = a; b < particles.length; b++) {
-                    let dx = particles[a].x - particles[b].x;
-                    let dy = particles[a].y - particles[b].y;
-                    let distance = Math.sqrt(dx * dx + dy * dy);
-                    
-                    // Interaction radius for connections
-                    if (distance < 120) {
-                        opacityValue = 1 - (distance / 120);
-                        // Using a glowing purple/blue color for the lines
-                        ctx.strokeStyle = `rgba(168, 85, 247, ${opacityValue * 0.5})`; 
-                        ctx.lineWidth = 1;
-                        ctx.beginPath();
-                        ctx.moveTo(particles[a].x, particles[a].y);
-                        ctx.lineTo(particles[b].x, particles[b].y);
-                        ctx.stroke();
+                var QR_M = [[0,0,0],[16,10,1],[28,16,1],[44,26,1],[32,18,2],[43,24,2],[27,16,4]];
+                function qrMask(m, x, y) {
+                    switch (m) {
+                        case 0: return (x + y) % 2 === 0;
+                        case 1: return y % 2 === 0;
+                        case 2: return x % 3 === 0;
+                        case 3: return (x + y) % 3 === 0;
+                        case 4: return (Math.floor(x / 3) + Math.floor(y / 2)) % 2 === 0;
+                        case 5: return ((x * y) % 2) + ((x * y) % 3) === 0;
+                        case 6: return (((x * y) % 2) + ((x * y) % 3)) % 2 === 0;
+                        default: return (((x + y) % 2) + ((x * y) % 3)) % 2 === 0;
                     }
                 }
-            }
-        }
+                function qrPenalty(g) {
+                    var n = g.length, p = 0, dark = 0;
+                    for (var a = 0; a < n; a++) {
+                        for (var h = 0; h < 2; h++) {
+                            var horiz = h === 0, run = 1;
+                            for (var b = 1; b <= n; b++) {
+                                var same = b < n && (horiz ? g[a][b] === g[a][b - 1] : g[b][a] === g[b - 1][a]);
+                                if (same) run++;
+                                else { if (run >= 5) p += run - 2; run = 1; }
+                            }
+                            for (var b2 = 0; b2 + 10 < n; b2++) {
+                                var s = '';
+                                for (var k = 0; k < 11; k++) s += (horiz ? g[a][b2 + k] : g[b2 + k][a]) ? '1' : '0';
+                                if (s === '10111010000' || s === '00001011101') p += 40;
+                            }
+                        }
+                    }
+                    for (var y = 0; y < n; y++) {
+                        for (var x = 0; x < n; x++) {
+                            if (g[y][x]) dark++;
+                            if (x < n - 1 && y < n - 1 && g[y][x] === g[y][x + 1] && g[y][x] === g[y + 1][x] && g[y][x] === g[y + 1][x + 1]) p += 3;
+                        }
+                    }
+                    return p + Math.floor(Math.abs((dark * 20) / (n * n) - 10)) * 10;
+                }
+                function qrMatrix(text) {
+                    var bytes = utf8(text), ver = 1;
+                    while (ver <= 6 && 12 + bytes.length * 8 > QR_M[ver][0] * QR_M[ver][2] * 8) ver++;
+                    if (ver > 6) return null;
+                    var per = QR_M[ver][0], ecn = QR_M[ver][1], blocks = QR_M[ver][2], cap = per * blocks;
+                    var bits = [];
+                    function put(v, len) { for (var i = len - 1; i >= 0; i--) bits.push((v >>> i) & 1); }
+                    put(4, 4); put(bytes.length, 8);
+                    for (var bi = 0; bi < bytes.length; bi++) put(bytes[bi], 8);
+                    put(0, Math.min(4, cap * 8 - bits.length));
+                    while (bits.length % 8) bits.push(0);
+                    var data = [];
+                    for (var i = 0; i < bits.length; i += 8) data.push(parseInt(bits.slice(i, i + 8).join(''), 2));
+                    for (var pad = 0xec; data.length < cap; pad ^= 0xec ^ 0x11) data.push(pad);
+                    var dataBlocks = [], ecBlocks = [];
+                    for (var b = 0; b < blocks; b++) {
+                        var chunk = data.slice(b * per, (b + 1) * per);
+                        dataBlocks.push(chunk);
+                        ecBlocks.push(rsRem(chunk, ecn));
+                    }
+                    var stream = [];
+                    for (var i2 = 0; i2 < per; i2++) for (var bk = 0; bk < dataBlocks.length; bk++) stream.push(dataBlocks[bk][i2]);
+                    for (var i3 = 0; i3 < ecn; i3++) for (var bk2 = 0; bk2 < ecBlocks.length; bk2++) stream.push(ecBlocks[bk2][i3]);
+                    var size = 17 + ver * 4, mods = [], fn = [];
+                    for (var y = 0; y < size; y++) { mods.push(new Array(size).fill(false)); fn.push(new Array(size).fill(false)); }
+                    function set(x, y, v) { if (x >= 0 && y >= 0 && x < size && y < size) { mods[y][x] = v; fn[y][x] = true; } }
+                    var finders = [[3,3],[size - 4,3],[3,size - 4]];
+                    for (var fi = 0; fi < finders.length; fi++) {
+                        var fx = finders[fi][0], fy = finders[fi][1];
+                        for (var dy = -4; dy <= 4; dy++) for (var dx = -4; dx <= 4; dx++) {
+                            var d = Math.max(Math.abs(dx), Math.abs(dy));
+                            set(fx + dx, fy + dy, d !== 2 && d !== 4);
+                        }
+                    }
+                    for (var t = 8; t < size - 8; t++) { set(6, t, t % 2 === 0); set(t, 6, t % 2 === 0); }
+                    if (ver > 1) {
+                        var c = size - 7;
+                        for (var dy2 = -2; dy2 <= 2; dy2++) for (var dx2 = -2; dx2 <= 2; dx2++) set(c + dx2, c + dy2, Math.max(Math.abs(dx2), Math.abs(dy2)) !== 1);
+                    }
+                    function drawFormat(mask) {
+                        var rem = mask;
+                        for (var i4 = 0; i4 < 10; i4++) rem = (rem << 1) ^ ((rem >>> 9) * 0x537);
+                        var f = ((mask << 10) | rem) ^ 0x5412;
+                        var bit = function (idx) { return ((f >>> idx) & 1) === 1; };
+                        for (var k = 0; k <= 5; k++) set(8, k, bit(k));
+                        set(8, 7, bit(6)); set(8, 8, bit(7)); set(7, 8, bit(8));
+                        for (var k2 = 9; k2 < 15; k2++) set(14 - k2, 8, bit(k2));
+                        for (var k3 = 0; k3 < 8; k3++) set(size - 1 - k3, 8, bit(k3));
+                        for (var k4 = 8; k4 < 15; k4++) set(8, size - 15 + k4, bit(k4));
+                        set(8, size - 8, true);
+                    }
+                    drawFormat(0);
+                    var idx = 0;
+                    for (var right = size - 1; right >= 1; right -= 2) {
+                        if (right === 6) right = 5;
+                        for (var vert = 0; vert < size; vert++) {
+                            for (var j = 0; j < 2; j++) {
+                                var x = right - j;
+                                var y = ((right + 1) & 2) === 0 ? size - 1 - vert : vert;
+                                if (!fn[y][x] && idx < stream.length * 8) {
+                                    mods[y][x] = ((stream[idx >>> 3] >>> (7 - (idx & 7))) & 1) === 1;
+                                    idx++;
+                                }
+                            }
+                        }
+                    }
+                    var best = mods, bestScore = Infinity;
+                    for (var m = 0; m < 8; m++) {
+                        drawFormat(m);
+                        var g = mods.map(function (row, ry) {
+                            return row.map(function (val, rx) { return fn[ry][rx] ? val : val !== qrMask(m, rx, ry); });
+                        });
+                        var sc = qrPenalty(g);
+                        if (sc < bestScore) { bestScore = sc; best = g; }
+                    }
+                    return best;
+                }
+                var grid = qrMatrix('https://linkedin.com/in/ronald-fabian-moreno-guzman');
+                if (!grid) return;
+                var n = grid.length, pad = 2, vb = n + pad * 2;
+                svg.setAttribute('viewBox', '0 0 ' + vb + ' ' + vb);
+                var d = '';
+                for (var y = 0; y < n; y++) {
+                    for (var x = 0; x < n; x++) {
+                        if (grid[y][x]) d += 'M' + (x + pad) + ' ' + (y + pad) + 'h1v1h-1z';
+                    }
+                }
+                var path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+                path.setAttribute('d', d);
+                path.setAttribute('fill', '#172223');
+                svg.appendChild(path);
+            })();
 
-        // Start (respetando prefers-reduced-motion)
-        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        resize();
-        if (!prefersReducedMotion) {
-            animate();
-        }
+            /* ---------------------------------------------------------
+               2. Índice desplegable (Curriculum Vitae) + Escape
+            --------------------------------------------------------- */
+            var openIdxBtn = document.getElementById('open-index-btn');
+            var closeIdxBtn = document.getElementById('close-index-btn');
+            var idxOverlay = document.getElementById('index-overlay');
+            var idxLinks = document.querySelectorAll('.index-link');
+
+            function setIndexOpen(open) {
+                idxOverlay.classList.toggle('is-open', open);
+                idxOverlay.setAttribute('aria-hidden', open ? 'false' : 'true');
+                openIdxBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            }
+
+            openIdxBtn.addEventListener('click', function () { setIndexOpen(true); });
+            closeIdxBtn.addEventListener('click', function () { setIndexOpen(false); });
+            idxLinks.forEach(function (link) {
+                link.addEventListener('click', function () { setIndexOpen(false); });
+            });
+            window.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && idxOverlay.classList.contains('is-open')) {
+                    setIndexOpen(false);
+                }
+            });
+
+            /* ---------------------------------------------------------
+               3. Barra superior adaptativa (tema Papel/Noche + progreso)
+            --------------------------------------------------------- */
+            var topbar = document.getElementById('topbar');
+            var topbarSec = document.getElementById('topbar-sec');
+            var progressEl = document.getElementById('topbar-progress');
+            var sheets = Array.prototype.slice.call(document.querySelectorAll('[data-sec]'));
+
+            function updateTopbar() {
+                var scrollTop = window.scrollY || document.documentElement.scrollTop;
+                var maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+                var ratio = Math.min(1, Math.max(0, scrollTop / maxScroll));
+                progressEl.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+
+                var probe = scrollTop + 90;
+                var active = sheets[0];
+                for (var i = 0; i < sheets.length; i++) {
+                    if (sheets[i].offsetTop <= probe) active = sheets[i];
+                }
+                if (active) {
+                    topbarSec.textContent = active.getAttribute('data-sec') || 'portada';
+                    topbar.classList.toggle('is-night', active.getAttribute('data-tone') === 'night');
+                }
+            }
+            window.addEventListener('scroll', updateTopbar, { passive: true });
+            window.addEventListener('resize', updateTopbar);
+            updateTopbar();
+
+            /* ---------------------------------------------------------
+               4. Fichas interactivas de Ecosistema & Herramientas
+            --------------------------------------------------------- */
+            var tiles = document.querySelectorAll('.tool-tile');
+            var toolNote = document.getElementById('tool-note');
+            var noteSwapTimer = null;
+            tiles.forEach(function (tile) {
+                function activate() {
+                    tiles.forEach(function (t) { t.classList.remove('is-active'); });
+                    tile.classList.add('is-active');
+                    var nextNote = tile.getAttribute('data-note') || '';
+                    if (toolNote.textContent.trim() === nextNote.trim()) return;
+                    if (noteSwapTimer) window.clearTimeout(noteSwapTimer);
+                    toolNote.classList.add('is-swapping');
+                    noteSwapTimer = window.setTimeout(function () {
+                        toolNote.textContent = nextNote;
+                        toolNote.classList.remove('is-swapping');
+                    }, 90);
+                }
+                tile.addEventListener('mouseenter', activate);
+                tile.addEventListener('focus', activate);
+                tile.addEventListener('click', activate);
+            });
+
+            /* ---------------------------------------------------------
+               5. Copiar correo en 1 clic, Guardar PDF y Volver arriba
+            --------------------------------------------------------- */
+            var copyBtn = document.getElementById('copy-email-btn');
+            var copyLabel = document.getElementById('copy-email-label');
+            if (copyBtn && copyLabel) {
+                copyBtn.addEventListener('click', function () {
+                    var email = 'ronaldf18@hotmail.com';
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(email).then(function () {
+                            copyLabel.textContent = '¡Copiado! ronaldf18@hotmail.com';
+                            setTimeout(function () {
+                                copyLabel.textContent = 'Copiar correo: ronaldf18@hotmail.com';
+                            }, 2200);
+                        });
+                    } else {
+                        copyLabel.textContent = email;
+                    }
+                });
+            }
+
+            var printBtn = document.getElementById('print-pdf-btn');
+            if (printBtn) {
+                printBtn.addEventListener('click', function () { window.print(); });
+            }
+
+            var topBtn = document.getElementById('back-top-btn');
+            if (topBtn) {
+                topBtn.addEventListener('click', function () {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+
+            /* ---------------------------------------------------------
+               6. Animaciones GSAP suaves (respetando reduced motion)
+            --------------------------------------------------------- */
+            var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (!reduceMotion && window.gsap && window.ScrollTrigger) {
+                gsap.registerPlugin(ScrollTrigger);
+
+                gsap.from('.gsap-hero', {
+                    y: 16,
+                    opacity: 0,
+                    duration: 0.45,
+                    ease: 'power3.out',
+                    stagger: 0.08,
+                    clearProps: 'transform,opacity'
+                });
+
+                gsap.utils.toArray('.gsap-reveal').forEach(function (el) {
+                    gsap.from(el, {
+                        y: 18,
+                        opacity: 0,
+                        duration: 0.42,
+                        ease: 'power3.out',
+                        clearProps: 'transform,opacity',
+                        scrollTrigger: {
+                            trigger: el,
+                            start: 'top 88%',
+                            once: true
+                        }
+                    });
+                });
+
+                gsap.utils.toArray('main .pen-stroke').forEach(function (path) {
+                    if (typeof path.getTotalLength !== 'function') return;
+                    var len = path.getTotalLength();
+                    if (!len) return;
+                    gsap.set(path, { strokeDasharray: len, strokeDashoffset: len });
+                    gsap.to(path, {
+                        strokeDashoffset: 0,
+                        duration: 0.52,
+                        ease: 'power2.out',
+                        scrollTrigger: {
+                            trigger: path.closest('section') || path,
+                            start: 'top 88%',
+                            once: true
+                        }
+                    });
+                });
+            }
+        });
     </script>
 </body>
 </html>
